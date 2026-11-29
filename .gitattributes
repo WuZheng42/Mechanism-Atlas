@@ -1,0 +1,6 @@
+# Keep source capsules and their downloadable model data byte-for-byte on checkout.
+*.html -text
+*.step binary
+*.glb binary
+*.webp binary
+*.ico binary

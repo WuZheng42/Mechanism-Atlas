@@ -1,0 +1,23 @@
+{
+  "id": "02",
+  "slug": "rack-pinion-gripper",
+  "title_zh": "齿轮齿条同步对中夹爪",
+  "title_en": "Rack & Pinion Concentric Gripper",
+  "category": "机器人与具身智能 - 末端执行器与夹爪",
+  "tags": [
+    "齿轮齿条",
+    "同步对中",
+    "恒定夹持力",
+    "直线导柱",
+    "末端执行器",
+    "平行夹爪"
+  ],
+  "summary": "中心渐开线小齿轮同步啮合上下反向双齿条，配合双线性导柱与防尘壳体，将旋转输入转化为 64 mm 大行程严格对中双向直线开合，全行程输出恒定夹持力且指端无高度偏移。",
+  "dof": 1,
+  "key_formula": "W(θ) = W_0 + 2 r_p θ, F_grip = η T_in / (2 r_p) = const",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

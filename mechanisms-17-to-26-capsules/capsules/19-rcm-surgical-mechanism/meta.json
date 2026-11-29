@@ -1,0 +1,23 @@
+{
+  "id": "19",
+  "slug": "rcm-surgical-mechanism",
+  "title_zh": "远心运动约束机构",
+  "title_en": "Remote Center of Motion (RCM) Mechanism",
+  "category": "机器人与具身智能 - 多自由度耦合与特种关节",
+  "tags": [
+    "远心运动",
+    "RCM",
+    "双平行四边形",
+    "达芬奇手术机器人",
+    "微创外科",
+    "几何硬约束"
+  ],
+  "summary": "对标达芬奇手术机器人（da Vinci Xi）核心双平行四边形连杆与共点偏航关节构型，通过纯机械几何硬约束将微创穿刺器械轴线在任意俯仰/偏航大摆角下死死锁定于空间虚拟不动点，实现穿刺口 0.000 mm 零径向漂移。",
+  "dof": 2,
+  "key_formula": "D(θ) = L_1·u(θ), e_RCM = ||D × u|| ≡ 0.000 mm",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

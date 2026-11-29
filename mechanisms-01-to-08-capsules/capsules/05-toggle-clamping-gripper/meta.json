@@ -1,0 +1,23 @@
+{
+  "id": "05",
+  "slug": "toggle-clamping-gripper",
+  "title_zh": "肘杆增力夹紧机构",
+  "title_en": "Toggle Linkage Clamping Mechanism",
+  "category": "机器人与具身智能 - 末端执行器与夹爪",
+  "tags": [
+    "肘杆机构",
+    "死点增力",
+    "过死点自锁",
+    "非线性力学",
+    "双叉连杆",
+    "焊装夹具"
+  ],
+  "summary": "中心推杆驱动双对称锡青铜肘杆连杆逼近并越过 180° 共线死点（达 186.9°），在行程末端实现夹持力指数级放大并依靠硬限位完成断电机械自锁。",
+  "dof": 1,
+  "key_formula": "MA = F_clamp / F_in = (R_k / L_jaw) · 1 / (2 tan α)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "31",
+  "slug": "one-way-sprag-clutch",
+  "title_zh": "楔块滚柱式单向超越离合器",
+  "title_en": "One-Way Sprag / Roller Clutch",
+  "category": "工业自动化与智能制造 - 举升装夹与安全传动",
+  "tags": [
+    "单向离合器",
+    "超越离合器",
+    "楔块自锁",
+    "斜坡星轮",
+    "逆止保护",
+    "摩擦自锁"
+  ],
+  "summary": "带 8 槽 7.0° 精密斜坡星轮、Ø11 mm 淬火传力滚柱与独立微型顶紧弹簧的单向超越离合器，支持正向自锁 1:1 刚性传扭与反向低阻脱开空转。",
+  "dof": 1,
+  "key_formula": "α_w / 2 < φ = arctan(μ)  (3.5° < 5.7°)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "08",
+  "slug": "christie-large-road-wheel-track",
+  "title_zh": "大负重轮无托带轮克里斯蒂履带模块",
+  "title_en": "Large Road-Wheel Christie / Slack-Track",
+  "category": "履带机械专题 - 外轮廓与基础轮系",
+  "tags": [
+    "克里斯蒂悬挂",
+    "大直径负重轮",
+    "无托带轮",
+    "松边直搭",
+    "长行程螺旋弹簧",
+    "高速越野"
+  ],
+  "summary": "4 颗 Ø180 mm 超大橡胶包胶双片负重轮紧密排布，彻底取消上方托带轮让上段松边履带直接搭在大负重轮顶面顺向滑行，配合独立长纵臂与实时压缩变密的工程黄长行程螺旋弹簧，展现低滚动阻力与高速越野吸振优势。",
+  "design_purpose": "解决传统小直径负重轮高速越野时转速过高、橡胶发热脱胶、滚阻大，以及上方托带轮增加寄生摩擦与泥雪卡滞、钢板弹簧行程过短无法高速吸振的工程痛点。",
+  "key_formula": "ω_w = v / R_w (轮径翻倍转速减半); F_s = k_s · r_c · Δφ; η_iso = 1 − ΔY_hull / H_b",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

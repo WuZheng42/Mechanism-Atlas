@@ -1,0 +1,23 @@
+{
+  "id": "01",
+  "slug": "parallelogram-gripper",
+  "title_zh": "平行四连杆夹爪机构",
+  "title_en": "Parallelogram Linkage Gripper",
+  "category": "机器人与具身智能 - 末端执行器与夹爪",
+  "tags": [
+    "平行四连杆",
+    "同步齿轮",
+    "末端执行器",
+    "圆弧平动",
+    "夹爪",
+    "零倾角偏转"
+  ],
+  "summary": "对称双平行四边形四连杆伺服夹爪，经中心 1:1 渐开线同步齿轮耦合为单自由度；双层轴向错开连杆杜绝小张角干涉，指端沿圆弧平动且夹持面倾角全程恒为 0°。",
+  "dof": 1,
+  "key_formula": "W(θ) = 2(L sin θ + a/2 − d_in), ΔY(θ) = L(cos θ − cos θ_min)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

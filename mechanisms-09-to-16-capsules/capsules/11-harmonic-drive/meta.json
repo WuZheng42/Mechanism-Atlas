@@ -1,0 +1,23 @@
+{
+  "id": "11",
+  "slug": "harmonic-drive",
+  "title_zh": "谐波减速器",
+  "title_en": "Harmonic Drive / Strain Wave Gear",
+  "category": "机器人与具身智能 - 核心精密减速器",
+  "tags": [
+    "谐波减速器",
+    "柔轮弹性变形",
+    "零背隙",
+    "波发生器",
+    "交叉滚子轴承",
+    "精密减速器"
+  ],
+  "summary": "30:1 对标 Harmonic Drive CSF 系列的杯形谐波减速器；通过椭圆波发生器与柔性薄壁球轴承驱动 60 齿金属柔轮连续弹性变形，在 62 齿固定外刚轮内实现长轴多齿全啮合、短轴完全脱开的零背隙大速比传动。",
+  "dof": 1,
+  "key_formula": "i = -Z_f / (Z_c - Z_f) = -60 / (62 - 60) = -30",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

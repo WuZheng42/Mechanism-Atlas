@@ -1,0 +1,22 @@
+{
+  "id": "20-transformable-wheel-track",
+  "slug": "transformable-wheel-track",
+  "title_zh": "轮履实时变形机构（RWT）",
+  "title_en": "Transformable Reconfigurable Wheel-Track (RWT)",
+  "category": "履带机械专题 - 机器人爬楼与特种变构",
+  "tags": [
+    "轮履变形",
+    "DARPA RWT",
+    "中心凸轮丝杠",
+    "三向伸缩撑杆",
+    "恒定周长变构"
+  ],
+  "summary": "对标 DARPA GXV-T RWT 经典轮履实时变构车轮，在单轮轮毂内集成中心丝杠/三瓣凸轮执行器、三组径向伸缩撑杆、三段弧形轮辋瓦块与双中置负重轮，外包 48 节定周长（1728 mm）柔性橡胶履带环，行进中平滑完成“圆形高速轮胎 ↔ 等腰三角形强越障履带”实时形态切换。",
+  "design_purpose": "彻底化解传统轮式车越野易陷、爬障弱与传统履带车公路速度慢、滚阻高的根本矛盾，使车辆无需停车即可在圆形高速轮与三角低比压履带间实时切换。",
+  "key_formula": "L_track = 48 × 36 = 1728.0 mm = 2πR_circ = 2πr_c + 2x_B + 2√(x_B² + H²); p_g(1)/p_g(0) = 0.25",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

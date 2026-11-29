@@ -1,0 +1,23 @@
+{
+  "id": "36",
+  "slug": "ackermann-steering",
+  "title_zh": "阿克曼转向梯形几何",
+  "title_en": "Ackermann Steering Geometry",
+  "category": "汽车与交通动力工程 - 转向与底盘悬架",
+  "tags": [
+    "阿克曼几何",
+    "转向梯形",
+    "齿轮齿条",
+    "瞬时转向圆心",
+    "ICR",
+    "汽车底盘"
+  ],
+  "summary": "齿轮齿条转向器配合后置内倾阿克曼转向梯形与四轮底盘总成，实时在地面投射四轮轴线延长线与瞬时转向圆心（ICR）交点，并在 HUD 中对比展示内轮转角恒大于外轮转角的几何曲线。",
+  "dof": 1,
+  "key_formula": "cot(δ_o) − cot(δ_i) = W / L",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

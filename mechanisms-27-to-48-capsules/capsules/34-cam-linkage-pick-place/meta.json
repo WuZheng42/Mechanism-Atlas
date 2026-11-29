@@ -1,0 +1,23 @@
+{
+  "id": "34",
+  "slug": "cam-linkage-pick-place",
+  "title_zh": "共轭凸轮连杆高速拾放单元",
+  "title_en": "Cam-Linkage Pick-and-Place Unit",
+  "category": "工业自动化与智能制造 - 高速往复与平面龙门",
+  "tags": [
+    "共轭凸轮",
+    "拾放单元",
+    "门字轨迹",
+    "5次多项式",
+    "几何锁合",
+    "高速自动化"
+  ],
+  "summary": "单根主凸轮轴同轴驱动 Z 轴升降与 X 轴平移两组共轭盘形凸轮，以无弹簧几何锁合双滚子摆臂和正交解耦导轨机构，纯机械相位同步合成高速“下降-停顿抓取-抬升-平移-释放”门字轨迹。",
+  "dof": 1,
+  "key_formula": "s(τ) = 10τ³ − 15τ⁴ + 6τ⁵ (C² 连续门字时序)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

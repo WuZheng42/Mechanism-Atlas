@@ -1,0 +1,23 @@
+{
+  "id": "09",
+  "slug": "intrack-trailing-arm-coil-pod",
+  "title_zh": "内置纵臂独立螺旋弹簧履带模块",
+  "title_en": "In-Track Trailing-Arm Coil Spring Pod",
+  "category": "履带机械专题 - 弹簧承压与悬挂系统",
+  "tags": [
+    "内置独立悬挂",
+    "纵臂摆臂",
+    "斜置螺旋弹簧",
+    "油压减振筒",
+    "模块化履带荚",
+    "零侵占车厢"
+  ],
+  "summary": "将 4 组斜向短纵臂与紧凑斜置螺旋弹簧+油压减振筒完全藏入上下两层履带之间的狭缝空腔内，形成可模块化外挂的履带总成；凸包滚过时每颗负重轮独立向上缩回吞掉石块，底边履带紧贴地形吸振。",
+  "design_purpose": "解决传统车内扭杆或弹簧塔侵占无人车电池/电控舱空间，以及刚性履带底盘压石时整车剧烈翘起、传感器失锁与单点接地打滑的工程痛点。",
+  "key_formula": "δ_k = L_0 − ‖P_top − P_bot(Δφ_k)‖; F_s = k_s · δ_k; k_w = k_s · (dL/dy)²",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

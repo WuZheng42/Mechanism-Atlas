@@ -1,0 +1,23 @@
+{
+  "id": "12",
+  "slug": "transverse-torsion-bar-track",
+  "title_zh": "横置贯穿式扭杆悬挂履带底盘",
+  "title_en": "Transverse Torsion-Bar Track Suspension",
+  "category": "履带机械专题 - 弹簧承压与悬挂系统",
+  "tags": [
+    "横置扭杆悬挂",
+    "左右交错排布",
+    "透明装甲底板",
+    "轴向扭转形变",
+    "剪应力伪彩",
+    "大行程独立悬挂"
+  ],
+  "summary": "透明化底盘装甲底板清晰展现 10 根左右交错排布（纵向错位 34 mm）的高强花键扭杆弹簧，一端锚固对侧车架、另一端连接本侧负重轮曲柄摆臂，支持单轮剧烈跳动冲击与实时轴向扭转及剪应力伪彩可视化。",
+  "design_purpose": "解决传统垂直螺旋弹簧占据车厢内部空间、比储能低且易暴露受损的痛点；通过横向贯穿全车底宽度的交错花键扭杆以长换行程，在不侵占乘员/动力舱的前提下实现超大负重轮动行程与极低重心。",
+  "key_formula": "θ = T·L / (G·J_p); τ_max = G·r·(θ_0 + Δθ) / L; F_y = T / (L_arm·cosφ)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

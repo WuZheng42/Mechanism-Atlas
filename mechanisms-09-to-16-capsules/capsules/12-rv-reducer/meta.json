@@ -1,0 +1,23 @@
+{
+  "id": "12",
+  "slug": "rv-reducer",
+  "title_zh": "RV减速器",
+  "title_en": "Rotate Vector Two-Stage Reducer",
+  "category": "机器人与具身智能 - 核心精密减速器",
+  "tags": [
+    "RV减速器",
+    "摆线针轮",
+    "双曲柄轴",
+    "两级封闭差动",
+    "角接触主轴承",
+    "工业机器人关节"
+  ],
+  "summary": "41:1 两级封闭复合精密减速器（对标 Nabtesco RV-E），前级由太阳轮（Z1=12）驱动两颗对称行星轮（Z2=24），后级经双偏心曲柄轴驱动两片 180° 反相摆线轮（Zg=19）在 20 针齿壳内啮合，配合背靠背角接触主轴承与刚性输出法兰架实现超高刚度与微弧分级精度。",
+  "dof": 1,
+  "key_formula": "i = 1 + (Z_2 / Z_1) * Z_p = 1 + (24 / 12) * 20 = 41",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

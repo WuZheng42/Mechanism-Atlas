@@ -1,0 +1,23 @@
+{
+  "id": "04",
+  "slug": "leadscrew-gripper",
+  "title_zh": "正反牙丝杠自锁夹爪",
+  "title_en": "Left-Right Handed Leadscrew Gripper",
+  "category": "机器人与具身智能 - 末端执行器与夹爪",
+  "tags": [
+    "正反牙丝杠",
+    "梯形螺纹",
+    "断电自锁",
+    "平行夹爪",
+    "推力轴承",
+    "双光轴导向"
+  ],
+  "summary": "单轴对称左旋/右旋 Tr16×4 梯形丝杠驱动双黄铜螺母与双光轴导向夹爪同步对中开合，利用小螺旋升角（λ=5.19°<φ'=8.25°）实现无抱闸断电机械自锁。",
+  "dof": 1,
+  "key_formula": "λ = arctan(L / πd₂) = 5.19° < φ' = 8.25°",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

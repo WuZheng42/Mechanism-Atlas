@@ -1,0 +1,23 @@
+{
+  "id": "29",
+  "slug": "scissor-lift-linkage",
+  "title_zh": "剪叉式同步升降机构",
+  "title_en": "Scissor Lift Linkage",
+  "category": "工业自动化与智能制造 - 举升装夹与安全传动",
+  "tags": [
+    "剪叉升降",
+    "多级连杆",
+    "行程放大",
+    "启动推力峰值",
+    "虚功原理",
+    "同步举升"
+  ],
+  "summary": "2 级中点铰接等长 X 形双排剪叉同步升降台，底部滚珠丝杠以 80 mm 小行程放大输出 205 mm 垂直举升高度，直观呈现最低位 8.02 倍初始启动推力峰值规律。",
+  "dof": 1,
+  "key_formula": "H = NL sin α,  F / W = N cot α",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

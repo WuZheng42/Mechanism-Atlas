@@ -1,0 +1,22 @@
+{
+  "id": "05-sprocket-track-engagement-modes",
+  "slug": "sprocket-track-engagement-modes",
+  "title_zh": "05 三种履带驱动啮合方式对比总成",
+  "title_en": "Sprocket-Track Engagement Comparator",
+  "category": "履带机械专题 - 轮带啮合与履带本体",
+  "tags": [
+    "窗孔咬合",
+    "双排柱销轮",
+    "HTD宽同步带",
+    "防泥堵对比",
+    "正驱动啮合"
+  ],
+  "summary": "同屏三工位同轴同步对比窗孔咬合橡胶带、笼式双排柱销金属链轨与宽幅HTD内齿同步橡胶带三大主动轮驱动机制，直观展示效率、防泥堵与防打滑边界。",
+  "design_purpose": "解决履带选型中高速静音效率、泥浆防堵排石与重载防打滑三者互斥的工程难题，为农林、重工与轻型机器人底盘提供直观可量化的轮带啮合选型标尺。",
+  "key_formula": "p_i = 2π·R_p / Z_i, η_3(m) = 0.98 - 0.28·m² - 0.04·τ",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

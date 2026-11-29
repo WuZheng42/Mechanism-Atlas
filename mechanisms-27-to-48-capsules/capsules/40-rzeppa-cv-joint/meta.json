@@ -1,0 +1,23 @@
+{
+  "id": "40",
+  "slug": "rzeppa-cv-joint",
+  "title_zh": "球笼式等速万向节与十字轴万向节",
+  "title_en": "Rzeppa CV Joint & Cardan Joint",
+  "category": "汽车与交通动力工程 - 动力分流与差速传动",
+  "tags": [
+    "球笼等速万向节",
+    "Rzeppa CV Joint",
+    "角平分面等速",
+    "十字轴对比",
+    "六球保持架",
+    "前驱半轴"
+  ],
+  "summary": "GKN Birfield-Rzeppa 6 球固定型等速万向节，精确建模半透明外钟形壳 6 条弧形子午滚道、内星形套、六孔球形保持架与 6 颗高光传力钢球；支持 0°–40° 轴间折角实时调节，直观展示钢球恒处 β/2 角平分面实现严格 1:1 等角速度传动并与十字轴万向节脉动曲线实时对比。",
+  "dof": 2,
+  "key_formula": "ω_out / ω_in ≡ 1 (Rzeppa, β/2 plane) vs cosβ / (1 − sin²β cos²θ) (Cardan)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

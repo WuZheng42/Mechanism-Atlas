@@ -1,0 +1,22 @@
+{
+  "id": "50",
+  "slug": "mechanical-iris-diaphragm",
+  "title_zh": "虹膜光圈多叶片同步缩放机构",
+  "title_en": "Mechanical Iris Diaphragm",
+  "category": "航空航天与精密医疗 - 光学与捕获机构",
+  "tags": [
+    "虹膜光圈",
+    "12叶片",
+    "光学光阑",
+    "径向滑槽",
+    "同步缩放"
+  ],
+  "summary": "对标 Thorlabs / 单反镜头 12 叶片精密机械虹膜光圈，精确建模 12 槽阳极铝固定底座、微阶梯错层三色月牙叶片、滚花朱砂橙旋转驱动环与可透视顶盖压环，微转 7.6° 实现 Ø46 至 Ø4 mm 零穿模连续缩放。",
+  "dof": "1 (多叶片同步向心缩放)",
+  "key_formula": "r_s(φ) = R_p cos(α) + √(L_pin² − R_p² sin²α)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

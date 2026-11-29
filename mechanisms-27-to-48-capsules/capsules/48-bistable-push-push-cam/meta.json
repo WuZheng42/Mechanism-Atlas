@@ -1,0 +1,23 @@
+{
+  "id": "48",
+  "slug": "bistable-push-push-cam",
+  "title_zh": "双稳态弹跳与按压旋转凸轮机构",
+  "title_en": "Bistable Snap-Through & Push-Push Cam",
+  "category": "消费与日常精巧机构 - 双稳态与平衡机构",
+  "tags": [
+    "双稳态机构",
+    "按压旋转凸轮",
+    "Push-Push",
+    "斜齿错位",
+    "高低止动槽",
+    "机械自锁"
+  ],
+  "summary": "4 斜齿防转按压推筒、旋转凸轮锁芯、外壳内壁 8 道高低交替止动导向槽与螺旋复位弹簧；支持单次按压触发与半透明外壳慢放，直观展现推筒到底释放时两段 22.5° 斜齿错位滑转切换伸出/缩回双稳态的机械巧思。",
+  "dof": 1,
+  "key_formula": "Δθ_click = 180° / N = 45° (22.5° press + 22.5° release),  S = 14.0 mm",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

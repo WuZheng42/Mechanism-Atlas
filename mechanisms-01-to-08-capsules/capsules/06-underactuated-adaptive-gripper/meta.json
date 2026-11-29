@@ -1,0 +1,23 @@
+{
+  "id": "06",
+  "slug": "underactuated-adaptive-gripper",
+  "title_zh": "欠驱动自适应包络连杆夹爪",
+  "title_en": "Underactuated Five-Bar Adaptive Gripper",
+  "category": "机器人与具身智能 - 末端执行器与夹爪",
+  "tags": [
+    "欠驱动夹爪",
+    "五连杆机构",
+    "自适应包络",
+    "Robotiq 2F-85",
+    "预紧弹簧",
+    "两阶段抓取"
+  ],
+  "summary": "对标 Robotiq 2F-85 经典构型，单推杆驱动双指五连杆差动机构与预紧复位弹簧，自动完成“先平行接近、近指节触碰异形物体受阻后驱动力转移迫使远指节内扣包络”的两阶段自适应抓取。",
+  "dof": 1,
+  "key_formula": "Stage 1: θ₂ ≡ 0° (Parallel) → Stage 2: θ₁ = const, θ₂ ↑ (Wrap)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

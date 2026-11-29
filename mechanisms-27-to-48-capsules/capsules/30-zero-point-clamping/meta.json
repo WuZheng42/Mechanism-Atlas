@@ -1,0 +1,23 @@
+{
+  "id": "30",
+  "slug": "zero-point-clamping",
+  "title_zh": "零点快换定位锁紧机构",
+  "title_en": "Zero-Point Clamping System",
+  "category": "工业自动化与智能制造 - 举升装夹与安全传动",
+  "tags": [
+    "零点快换",
+    "碟形弹簧",
+    "断气自锁",
+    "锥面定位",
+    "钢球锁紧",
+    "CNC工装"
+  ],
+  "summary": "对标 SCHUNK VERO-S 的气动解锁、碟簧常闭机械锁紧零点快换卡盘，通过环形斜面活塞与 6 颗均布淬火钢球实现断气 14+ kN 巨力抱死与通气瞬时松开。",
+  "dof": 1,
+  "key_formula": "F_clamp = F_spring · cot(α_p + ρ) · tan(45° - ρ)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

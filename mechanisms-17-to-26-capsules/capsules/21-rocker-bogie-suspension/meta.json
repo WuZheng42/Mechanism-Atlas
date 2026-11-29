@@ -1,0 +1,23 @@
+{
+  "id": "21",
+  "slug": "rocker-bogie-suspension",
+  "title_zh": "摇臂转向架被动越障悬架",
+  "title_en": "Rocker-Bogie Suspension",
+  "category": "机器人与具身智能 - 特种移动底盘机构",
+  "tags": [
+    "摇臂转向架",
+    "火星车底盘",
+    "被动越障",
+    "差速平均",
+    "六轮贴地",
+    "Rocker-Bogie"
+  ],
+  "summary": "对标 NASA 好奇号/毅力号火星车的六轮独立转向摇臂转向架悬架，取消弹性元件，通过左右主摇臂、前副转向架与车体顶部中心差速平均杆实现单侧攀爬高凸岩石时六轮始终贴地均载且车身俯仰角严格减半。",
+  "dof": 3,
+  "key_formula": "θ_body = (θ_L + θ_R) / 2",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "14",
+  "slug": "recoil-spring-grease-tensioner",
+  "title_zh": "缓冲弹簧与黄油缸浮动张紧总成",
+  "title_en": "Recoil Spring & Grease-Cylinder Tensioner",
+  "category": "履带机械专题 - 张紧防脱与转向系统",
+  "tags": [
+    "黄油张紧缸",
+    "预紧螺旋缓冲簧",
+    "卡石退让防崩断",
+    "导向叉",
+    "黄油注油嘴",
+    "履带防脱"
+  ],
+  "summary": "放大剖切前置浮动导向轮背后的工业级张紧退让核心（导向叉、铜制黄油注油嘴、剖切高压油缸、镀铬活塞杆与超大刚度工程黄预紧螺旋缓冲簧），支持“调节张紧行程”与“模拟石块卡入瞬间退让防崩断”双工况实时物理演示。",
+  "design_purpose": "解决工程履带磨损拉长需刚性张紧、但石块卡入轮链间隙时刚性顶死会瞬间拉断销轴或崩裂减速箱的生死矛盾；通过串联浮动黄油缸与超大预紧螺旋缓冲簧实现慢速调紧与毫秒级弹性退让解耦。",
+  "key_formula": "F_recoil = F_0 + k_s·Δx_recoil; F_grease = P_grease·(πD_p²/4) ≥ 2T_track; δ_sag ≈ qL²/(8T)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

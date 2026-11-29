@@ -1,0 +1,22 @@
+{
+  "id": "04-asymmetric-right-triangle-pod",
+  "slug": "asymmetric-right-triangle-pod",
+  "title_zh": "04 非对称直角三角履带模块",
+  "title_en": "Asymmetric Right-Triangle Track Pod",
+  "category": "履带机械专题 - 外轮廓与基础轮系",
+  "tags": [
+    "非对称直角三角",
+    "高置驱动轮",
+    "不等距负重轮",
+    "大接近角爬障",
+    "紧凑总长"
+  ],
+  "summary": "后侧84.5°近垂直收口、前侧27.2°长爬坡斜边的非对称直角三角履带总成，配合后上高置驱动轮、前下低位弹簧张紧轮与3颗不等距承重轮，兼顾极致短机身与超大单向爬障能力。",
+  "design_purpose": "解决传统等腰三角履带后侧斜边冗余导致车体过长、扁平履带又难以获得高爬障接近角的空间与越障矛盾，同时将终传动驱动轮高悬隔绝泥水与岩石撞击。",
+  "key_formula": "F_climb = N·(μ·sinα - cosα), L_total = N·p = 1437.05 mm",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

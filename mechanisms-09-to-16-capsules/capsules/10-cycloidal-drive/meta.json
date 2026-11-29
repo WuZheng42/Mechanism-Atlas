@@ -1,0 +1,23 @@
+{
+  "id": "10",
+  "slug": "cycloidal-drive",
+  "title_zh": "摆线针轮减速器",
+  "title_en": "Cycloidal Drive",
+  "category": "机器人与具身智能 - 核心精密减速器",
+  "tags": [
+    "摆线针轮",
+    "短幅外摆线",
+    "双盘动平衡",
+    "一齿差",
+    "高抗冲击",
+    "精密减速器"
+  ],
+  "summary": "11:1 双相位 180° 对称短幅外摆线针轮减速器，外圈 12 根固定针齿销与双片 11 齿摆线轮滚动啮合，经双偏心凸轮输入与六柱销等速输出机构（D_hole = D_pin + 2e）实现反向大减速比与径向力自平衡。",
+  "dof": 1,
+  "key_formula": "i = -Z_c / (Z_p - Z_c) = -11, D_hole = D_pin + 2e = 16 mm",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

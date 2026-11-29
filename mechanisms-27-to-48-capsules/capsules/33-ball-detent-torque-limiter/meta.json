@@ -1,0 +1,23 @@
+{
+  "id": "33",
+  "slug": "ball-detent-torque-limiter",
+  "title_zh": "钢球式过载保护扭力限制器",
+  "title_en": "Ball-Detent Torque Limiter",
+  "category": "工业自动化与智能制造 - 举升装夹与安全传动",
+  "tags": [
+    "扭力限制器",
+    "过载保护",
+    "钢球锥窝",
+    "碟形弹簧",
+    "微动开关",
+    "零背隙联轴器"
+  ],
+  "summary": "6 颗高强传力钢球在碟形弹簧预紧力下嵌入驱动法兰 45° 锥形球窝实现零背隙同步传动；负载卡死过载时钢球瞬间顶开碟簧跳出球窝卸载 91% 冲击转矩，并由轴向触发环联动微动开关毫秒级切断动力。",
+  "dof": 1,
+  "key_formula": "T_max = F_a · R_p · (tan α + μ) / (1 − μ tan α) ≈ 67.6 N·m",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "mechanism-atlas",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.23.4" },
+  "scripts": {
+    "dev": "npm run prepare:site && astro dev",
+    "build": "npm run prepare:site && astro build",
+    "preview": "astro preview",
+    "prepare:site": "node scripts/prepare-site.mjs",
+    "thumbnails": "node scripts/capture-thumbnails.mjs",
+    "verify": "node scripts/verify-site.mjs"
+  },
+  "dependencies": {
+    "astro": "7.4.13",
+    "fflate": "0.8.3"
+  },
+  "devDependencies": {
+    "puppeteer-core": "25.2.0"
+  }
+}

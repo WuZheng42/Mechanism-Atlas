@@ -1,0 +1,22 @@
+{
+  "id": "21-morphing-variable-geometry-track",
+  "slug": "morphing-variable-geometry-track",
+  "title_zh": "等周长可变几何轮廓自适应履带",
+  "title_en": "Morphing Variable-Geometry Track Frame",
+  "category": "履带机械专题 - 机器人爬楼与特种变构",
+  "tags": [
+    "等周长约束",
+    "可变几何履带",
+    "十字滑槽四连杆",
+    "扁平菱形三角三态",
+    "VGTV变构"
+  ],
+  "summary": "由十字精密直线滑槽机架、双向协同丝杠与四连杆伸缩内骨架构成的可重构履带模块，严格遵循闭环等周长解析方程（38节×34mm = 1292.0mm，误差 < 0.01%），拖动滑块无级切换“低矮扁平长履带 ↔ 45°正菱形越障态 ↔ 54.3°高耸三角态”。",
+  "design_purpose": "解决固定外形履带难以兼顾低重心钻洞巡航与高接近角爬障越沟的矛盾，同时利用闭式等周长约束彻底消除变构过程中的履带松弛脱轨与过张拉崩断风险。",
+  "key_formula": "2√(a² + y_T²) + 2√(a² + y_B²) + 2πr_p = 1292.00 mm (err < 0.01%)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

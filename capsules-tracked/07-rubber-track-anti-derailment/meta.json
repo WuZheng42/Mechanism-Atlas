@@ -1,0 +1,23 @@
+{
+  "id": "07",
+  "slug": "rubber-track-anti-derailment",
+  "title_zh": "钢丝芯橡胶履带与防脱轨导向总成",
+  "title_en": "Steel-Cord Rubber Track & Anti-Derailment Guide",
+  "category": "履带机械专题 - 轮带啮合与履带本体",
+  "tags": [
+    "钢丝芯橡胶履带",
+    "锻钢芯铁",
+    "双片负重轮",
+    "防脱轨护板",
+    "原地差速转向",
+    "无接头钢丝绳"
+  ],
+  "summary": "剖视无接头高强钢丝绳抗拉层与周期排布锻钢芯铁凸耳，配合双片式负重轮 24 mm 夹缝与外侧防脱护板，动态模拟原地差速转向横向侧推力下的内夹外挡防脱轨机制。",
+  "design_purpose": "解决纯橡胶履带抗拉强度不足易拉断跳齿、以及原地差速转向承受巨大横向搓地侧推力时柔性履带易翻边脱轨（De-tracking）的两大工程失效痛点。",
+  "key_formula": "L = 2D + 2πR_s = N·P (1344 mm = 32 × 42 mm); N_guide = F_lat·cos(β) − μ_s·N_wheel",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "16",
+  "slug": "sea-qdd-actuator",
+  "title_zh": "串联弹性执行器与准直驱关节",
+  "title_en": "SEA & QDD Actuator",
+  "category": "机器人与具身智能 - 多自由度耦合与特种关节",
+  "tags": [
+    "串联弹性执行器",
+    "准直驱关节",
+    "SEA",
+    "QDD",
+    "平面螺旋扭簧",
+    "外转子无框电机",
+    "内置行星减速",
+    "双编码器力矩感知"
+  ],
+  "summary": "融合 MIT Mini Cheetah 准直驱（QDD）与 ANYmal 串联弹性（SEA）构型：扁平外转子无框力矩电机内嵌 5:1 单级行星减速器，输出端串联一体式三臂平面阿基米德螺旋扭簧、交叉滚子主轴承与双绝对值磁编码器，实现高频冲击弹性吸能与高精度差分力矩感知。",
+  "dof": 1,
+  "key_formula": "τ = K_s · Δθ = K_s · (θ_out − θ_m / i),  E = ½ K_s Δθ²",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

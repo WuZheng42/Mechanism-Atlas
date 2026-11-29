@@ -1,0 +1,23 @@
+{
+  "id": "35",
+  "slug": "differential-and-torsen",
+  "title_zh": "开放式圆锥差速器与托森自锁差速器",
+  "title_en": "Open Differential & Torsen LSD",
+  "category": "汽车与交通动力工程 - 动力分流与差速传动",
+  "tags": [
+    "差速器",
+    "圆锥齿轮",
+    "托森LSD",
+    "动力分流",
+    "转速平均方程",
+    "汽车底盘"
+  ],
+  "summary": "3:1 主减速锥齿轮配合双行星锥齿轮开放式差速器，支持直行等速、过弯差速与单轮打滑工况连续调节，并对比展示开放式等矩分配与托森 LSD（TBR 3.5:1）扭矩感应限滑原理。",
+  "dof": 2,
+  "key_formula": "ω_L + ω_R = 2 ω_c , T_high / T_low ≤ TBR",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

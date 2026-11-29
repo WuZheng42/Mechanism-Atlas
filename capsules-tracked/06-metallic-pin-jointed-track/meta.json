@@ -1,0 +1,22 @@
+{
+  "id": "06-metallic-pin-jointed-track",
+  "slug": "metallic-pin-jointed-track",
+  "title_zh": "06 金属铰接链轨节与双销橡胶衬套履带",
+  "title_en": "Pin-Jointed Metallic Track & Rubber Bushing",
+  "category": "履带机械专题 - 轮带啮合与履带本体",
+  "tags": [
+    "双销金属履带",
+    "硫化橡胶衬套",
+    "端部连接器",
+    "中心防脱导向齿",
+    "免润滑扭转弹性"
+  ],
+  "summary": "微距精建9节连续铰接双管铸钢履带板、中心防脱导向齿、两侧温润米白端部连接器、双合金钢销及内部硫化橡胶扭转衬套，结合双排驱动链轮过弯与动态剖切揭示免润滑低噪弯折原理。",
+  "design_purpose": "解决传统干式单销金属履带在数十吨重载与泥沙工况下销孔剧烈磨粒磨损、节距拉长断链与高噪音痛点，通过双销角平分与硫化橡胶弹性剪切扭转实现免润滑超长寿命。",
+  "key_formula": "K_θ = 4π·G·L_b / (r_i⁻² - r_o⁻²), θ_b = β / 2",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

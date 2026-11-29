@@ -1,0 +1,23 @@
+{
+  "id": "14",
+  "slug": "bevel-differential-wrist",
+  "title_zh": "锥齿轮差速手腕关节",
+  "title_en": "Bevel Gear Differential Joint",
+  "category": "机器人与具身智能 - 多自由度耦合与特种关节",
+  "tags": [
+    "锥齿轮差速",
+    "2-DOF手腕",
+    "功率叠加",
+    "正交解耦",
+    "人形机器人",
+    "球面轨迹"
+  ],
+  "summary": "1:1 对称直齿锥齿轮（Z=24, m=2.0mm, δ=45°）两自由度差速手腕关节，支持同向俯仰 Pitch、反向横滚 Roll 与差速复合三模式一键切换，直观呈现双电机功率叠加与正交运动解耦原理。",
+  "dof": 2,
+  "key_formula": "ω_pitch = (ω_L + ω_R) / 2,  ω_roll = (ω_L - ω_R) / 2",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "10",
+  "slug": "dual-wheel-rocker-bogie-track",
+  "title_zh": "双轮平衡肘摇臂台车悬挂模块",
+  "title_en": "Dual-Wheel Rocker-Bogie Track Suspension",
+  "category": "履带机械专题 - 弹簧承压与悬挂系统",
+  "tags": [
+    "平衡肘台车",
+    "翘翘板杠杆",
+    "均载贴地",
+    "高度减半滤波",
+    "垂向缓冲弹簧",
+    "六轮三台车"
+  ],
+  "summary": "6 颗双片式包胶负重轮两两成组铰接在 3 根平衡肘（翘翘板）小横梁两端，横梁中心通过垂向滑柱与工程黄缓冲螺旋弹簧连向主纵梁；凸包滚过时前轮翘起通过杠杆主动压紧相邻后轮贴地均载。",
+  "design_purpose": "解决刚性履带或软独立悬挂压障时单轮过载吃重、相邻负重轮悬空失压导致接地比压畸变与软泥打滑的工程痛点，通过跷跷板杠杆实现两轮恒定均载与冲击减半滤波。",
+  "key_formula": "Δy_c = (y_f + y_r) / 2; α = arcsin((y_f − y_r) / 2L); F_f = F_r = F_c / 2",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

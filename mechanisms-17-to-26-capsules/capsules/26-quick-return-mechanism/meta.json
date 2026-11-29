@@ -1,0 +1,23 @@
+{
+  "id": "26",
+  "slug": "quick-return-mechanism",
+  "title_zh": "急回特性曲柄摇杆与牛头刨导杆机构",
+  "title_en": "Quick-Return Mechanism (Crank-Shaper Slotted Link)",
+  "category": "工业自动化与智能制造 - 高速往复与平面龙门",
+  "tags": [
+    "急回机构",
+    "摆动导杆",
+    "牛头刨床",
+    "极位夹角",
+    "燕尾导轨",
+    "行程速比系数"
+  ],
+  "summary": "对标经典 B6050 工业牛头刨床摆动导杆急回主传动机构（中心距 90 mm、曲柄半径 45 mm、导杆长 210 mm），极位夹角 60° 带来 240° 慢速大推力切削与 120° 高速空回，精确实现 K = 2.00 急回特性与 3.00× 峰值空回速度。",
+  "dof": 1,
+  "key_formula": "K = (180° + θ) / (180° - θ) = 240° / 120° = 2.00",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

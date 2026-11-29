@@ -1,0 +1,23 @@
+{
+  "id": "32",
+  "slug": "magnetic-coupling-drive",
+  "title_zh": "永磁耦合无接触密封传动",
+  "title_en": "Magnetic Coupling Drive",
+  "category": "工业自动化与智能制造 - 举升装夹与安全传动",
+  "tags": [
+    "永磁耦合",
+    "无接触传动",
+    "零泄漏静密封",
+    "磁力泵",
+    "隔离套",
+    "过载打滑保护"
+  ],
+  "summary": "6 对极（12 极 N/S 交替）同轴同步永磁耦合器，借助全密闭非导磁不锈钢隔离套实现隔墙无接触传扭与零泄漏静密封，并支持模拟过载磁滑差打滑保护。",
+  "dof": 1,
+  "key_formula": "T(δ) = T_max · sin(p · δ) = 65 · sin(6δ) N·m",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "27",
+  "slug": "scotch-yoke-mechanism",
+  "title_zh": "曲柄滑槽正弦机构",
+  "title_en": "Scotch Yoke Mechanism",
+  "category": "工业自动化与智能制造 - 高速往复与平面龙门",
+  "tags": [
+    "曲柄滑槽",
+    "纯正弦简谐",
+    "阀门执行器",
+    "黄铜滑块",
+    "双向导杆",
+    "零二阶谐波"
+  ],
+  "summary": "工业阀门执行器式双向导杆曲柄滑槽机构，匀速曲柄销驱动嵌于垂直直槽内的锡青铜滑块，将旋转运动精准转换为零高次谐波的纯正弦直线往复运动。",
+  "dof": 1,
+  "key_formula": "x(θ) = R cos θ,  v(θ) = -Rω sin θ",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

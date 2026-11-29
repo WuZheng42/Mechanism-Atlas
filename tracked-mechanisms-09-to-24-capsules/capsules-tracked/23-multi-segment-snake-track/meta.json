@@ -1,0 +1,22 @@
+{
+  "id": "23-multi-segment-snake-track",
+  "slug": "multi-segment-snake-track",
+  "title_zh": "多节蛇形串联废墟搜救履带机器人",
+  "title_en": "Multi-Segment Snake Tracked Robot",
+  "category": "履带机械专题 - 机器人爬楼与特种变构",
+  "tags": [
+    "蛇形串联履带",
+    "双面可倒置",
+    "2-DOF万向关节",
+    "废墟搜救",
+    "仿生爬高阶"
+  ],
+  "summary": "由3节双面可倒置紧凑型履带单元与2套正交2-DOF（俯仰+偏航）主动万向关节串联组成，配备6条32节（共192节）同步真滚动人字履带；支持平地行进、蛇形抬头搭桥爬高阶与狭缝S形偏航绕障三种模式实时协同演示。",
+  "design_purpose": "解决地震废墟与狭窄管道搜救中“小截面钻缝、高垂直断坎攀爬、翻车倒置脱困与连续急弯绕障”四重矛盾，通过三节双面履带与主动2-DOF关节协同，克服单节刚性履带易顶死、易翻车失效与转弯卡滞的痛点。",
+  "key_formula": "L_loop = 32 × 18.366 = 587.72 mm; H_max ≈ L_seg·sin θ_max + R_lug",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "11",
+  "slug": "horstmann-horizontal-spring-bogie",
+  "title_zh": "霍斯曼水平弹簧外置台车悬挂",
+  "title_en": "Horstmann Horizontal-Spring Bogie",
+  "category": "履带机械专题 - 弹簧承压与悬挂系统",
+  "tags": [
+    "霍斯曼悬挂",
+    "对向曲肘摇臂",
+    "双层嵌套弹簧",
+    "水平同轴阻尼",
+    "外置模块化台车",
+    "零侵占电池舱"
+  ],
+  "summary": "精确建模两只对向 L 形曲肘摇臂与中间水平横置的双层嵌套反旋粗螺旋弹簧+内置同轴油压阻尼减振筒，整套高刚度悬挂通过外置支架螺栓挂装于车体侧壁外侧，实现零侵占车厢内部电池空间。",
+  "design_purpose": "解决车内扭杆与立式弹簧塔严重侵占电动履带车动力电池舱容积、且受损后车内拆修困难的痛点，利用对向曲肘将垂向跳动转化为水平压缩，把双层高刚度弹簧完全外挂于车体侧面。",
+  "key_formula": "δ_h = Δx_L + Δx_R; k_eq = k_outer + k_inner; F_h = k_eq · δ_h + c_d · v_h",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

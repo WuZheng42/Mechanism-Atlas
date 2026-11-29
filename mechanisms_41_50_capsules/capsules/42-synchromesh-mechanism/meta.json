@@ -1,0 +1,23 @@
+{
+  "id": "42",
+  "slug": "synchromesh-mechanism",
+  "title_zh": "锁环式惯性同步器机构",
+  "title_en": "Synchromesh Cone-Ring Mechanism",
+  "category": "汽车与交通动力工程 - 发动机配气与换挡",
+  "tags": [
+    "同步器",
+    "锁环式惯性同步器",
+    "变速箱",
+    "锥面摩擦",
+    "倒角锁齿",
+    "BorgWarner"
+  ],
+  "summary": "精确建模 BorgWarner 双挡位对称单锥面锁环式惯性同步器（主轴、花键毂、3滑块与环簧、朱砂橙滑动套、左右黄铜锁环、1/2挡渐开线齿轮与拨叉），完整演示空挡、锥面锁止调速、解除阻挡与顺滑挂挡四阶段流程。",
+  "dof": "1 (主轴旋转) + 1 (拨叉轴向换挡)",
+  "key_formula": "T_f = (μ · F_a · R_m) / sin(α) > T_i",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

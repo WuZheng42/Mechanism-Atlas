@@ -1,0 +1,22 @@
+{
+  "id": "49",
+  "slug": "constant-force-gravity-arm",
+  "title_zh": "恒力弹簧与重力平衡补偿机构",
+  "title_en": "Constant-Force Spring & Zero-Gravity Arm",
+  "category": "消费与日常精巧机构 - 双稳态与平衡机构",
+  "tags": [
+    "恒力弹簧",
+    "零自由长拉簧",
+    "重力平衡",
+    "平行四连杆",
+    "Anglepoise"
+  ],
+  "summary": "精确建模平行四连杆悬停支臂、偏置零自由长拉簧与可调配重节点，支持拖拽任意俯仰角并在 HUD 中实时对比重力矩与弹簧补偿力矩的完美重合。",
+  "dof": "1 (平行四连杆中性静平衡)",
+  "key_formula": "τ_s(θ) = k·a·b·cos(θ) ≡ m·g·L·cos(θ)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

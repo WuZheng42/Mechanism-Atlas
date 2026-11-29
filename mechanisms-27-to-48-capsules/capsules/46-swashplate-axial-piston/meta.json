@@ -1,0 +1,23 @@
+{
+  "id": "46",
+  "slug": "swashplate-axial-piston",
+  "title_zh": "斜盘式轴向柱塞变排量机构",
+  "title_en": "Swashplate Axial Piston Mechanism",
+  "category": "航空航天与精密医疗 - 液压与精密机械",
+  "tags": [
+    "轴向柱塞泵",
+    "斜盘变量",
+    "球铰滑靴",
+    "腰形配流盘",
+    "过零换向",
+    "液压传动"
+  ],
+  "summary": "7 柱塞过零双向变量斜盘式轴向柱塞机构；半剖旋转缸体配合球铰静压滑靴、回程盘与双腰形配流盘，通过 -20° 至 +20° 实时调节斜盘倾角实现无级变排量与油流反向切换。",
+  "dof": 2,
+  "key_formula": "z_k = R_p tan(γ) cos(θ + 2πk/7),  V_g = 2 N A_p R_p tan|γ|",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

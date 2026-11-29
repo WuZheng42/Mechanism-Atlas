@@ -1,0 +1,23 @@
+{
+  "id": "39",
+  "slug": "double-wishbone-suspension",
+  "title_zh": "双叉臂与多连杆独立悬架运动学",
+  "title_en": "Double Wishbone & Multi-Link Kinematics",
+  "category": "汽车与交通动力工程 - 转向与底盘悬架",
+  "tags": [
+    "双叉臂悬架",
+    "SLA不等长四杆",
+    "负外倾补偿",
+    "瞬时转动中心",
+    "螺旋弹簧减振器",
+    "防倾杆"
+  ],
+  "summary": "保时捷 GT3 级上短下长（SLA）不等长双叉臂独立悬架运动学模型，闭式解算上下 A 字控制臂、羊角转向节、同轴螺旋弹簧减振器与防倾杆，实时绘制空间瞬时转动中心（IC）与车轮跳动负外倾角（Camber）补偿曲线。",
+  "dof": 1,
+  "key_formula": "γ(θ_l) = γ_0 − (φ_k(θ_l) − φ_k0),  IC = Line(A,B) ∩ Line(D,C)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

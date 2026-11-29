@@ -1,0 +1,23 @@
+{
+  "id": "24",
+  "slug": "roller-gear-cam-indexer",
+  "title_zh": "弧面凸轮分割器",
+  "title_en": "Roller Gear Cam Indexer",
+  "category": "工业自动化与智能制造 - 间歇分度与精密传动",
+  "tags": [
+    "弧面凸轮",
+    "间歇分度",
+    "修正正弦",
+    "零背隙预紧",
+    "滚针随动器",
+    "90°交错轴"
+  ],
+  "summary": "6 工位 90° 空间交错轴弧面凸轮分割器（C = 95 mm），采用 180° 停歇直脊双向预紧自锁与 180° 修正正弦（MS）空间锥度弧面脊，驱动 6 颗滚针随动器实现无冲击高速精密分度。",
+  "dof": 1,
+  "key_formula": "V_m = 4π/(4+π) ≈ 1.760, A_m = ±4π²/(4+π) ≈ ±5.528, Δφ = 360°/6 = 60°",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

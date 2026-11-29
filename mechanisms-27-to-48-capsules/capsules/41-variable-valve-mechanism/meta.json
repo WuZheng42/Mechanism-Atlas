@@ -1,0 +1,23 @@
+{
+  "id": "41",
+  "slug": "variable-valve-mechanism",
+  "title_zh": "可变气门升程与正时凸轮摇臂机构",
+  "title_en": "Variable Valve Timing & Lift Mechanism (VTEC)",
+  "category": "汽车与交通动力工程 - 发动机配气与换挡",
+  "tags": [
+    "VTEC",
+    "可变气门升程",
+    "三凸轮三摇臂",
+    "液压同步锁止销",
+    "发动机配气",
+    "Valvetronic"
+  ],
+  "summary": "基于 DOHC VTEC 三凸轮三摇臂配气结构，通过内置三段式液压同步锁止销在低速省油凸轮（7.1 mm 升程 / 220° CA）与高速高升程凸轮（11.1 mm 升程 / 296° CA）间瞬时切换，兼顾低扭油耗与高转极限进气效率。",
+  "dof": 1,
+  "key_formula": "L_v(θ) = i_R · [(1 − s)·h_L(θ) + s·h_H(θ)],  i_R = L_2 / L_1 = 1.50",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

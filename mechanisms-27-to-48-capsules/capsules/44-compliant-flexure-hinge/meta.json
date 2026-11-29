@@ -1,0 +1,23 @@
+{
+  "id": "44",
+  "slug": "compliant-flexure-hinge",
+  "title_zh": "柔性铰链与微纳米柔顺放大机构",
+  "title_en": "Compliant Mechanism & Flexure Hinge",
+  "category": "航空航天与精密医疗 - 微纳与空间机构",
+  "tags": [
+    "柔性铰链",
+    "柔顺放大机构",
+    "压电陶瓷致动器",
+    "菱形桥式结构",
+    "零背隙",
+    "应力云图"
+  ],
+  "summary": "一体式线切割钛合金菱形桥式柔性放大机构，由中心多层 PZT 压电陶瓷堆栈驱动，借助 8 处圆弧直梁薄壁柔性铰链的弹性弯曲实现 4.4× 微纳位移放大，具备绝对零背隙、零摩擦与亚纳米分辨率。",
+  "dof": 1,
+  "key_formula": "A = Δy_out / Δx_in ≈ cot(α) ≈ 4.4×, K_θ = 2Ebt^(5/2) / (9πR_h^(1/2))",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

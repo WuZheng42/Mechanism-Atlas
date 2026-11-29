@@ -1,0 +1,23 @@
+{
+  "id": "38",
+  "slug": "push-belt-cvt",
+  "title_zh": "推力钢带锥轮无级变速机构",
+  "title_en": "Push-Belt CVT Variator",
+  "category": "汽车与交通动力工程 - 动力分流与差速传动",
+  "tags": [
+    "无级变速器",
+    "推力钢带",
+    "液压锥轮",
+    "连续变速比",
+    "Van Doorne",
+    "汽车传动"
+  ],
+  "summary": "基于 Bosch/Van Doorne 24 mm 推力钢带架构的汽车无级变速变矩单元，由对角布置的主从动固定/液压可动 11° 圆锥盘与 80 片串联马氏体推力钢带组成，在恒定带长约束下实现 2.125:1 至 0.471:1（速比覆盖 4.52）连续无级变速。",
+  "dof": 2,
+  "key_formula": "i = ω_1 / ω_2 = R_2(R_1) / R_1,  L_0 = 2C cosγ + π(R_1+R_2) + 2γ(R_2-R_1)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

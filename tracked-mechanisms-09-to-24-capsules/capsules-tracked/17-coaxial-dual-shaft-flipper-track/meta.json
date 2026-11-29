@@ -1,0 +1,22 @@
+{
+  "id": "17-coaxial-dual-shaft-flipper-track",
+  "slug": "coaxial-dual-shaft-flipper-track",
+  "title_zh": "内外双层同轴轴心前摆臂爬楼履带",
+  "title_en": "Coaxial Dual-Shaft Front-Flipper Track",
+  "category": "履带机械专题 - 机器人爬楼与特种变构",
+  "tags": [
+    "内外双层同轴轴",
+    "360°无限摆臂",
+    "排爆爬楼机器人",
+    "蜗轮自锁",
+    "主副履带1:1同步"
+  ],
+  "summary": "对标 PackBot 排爆机器人核心前摆臂同轴双轴传动单元：实心内驱动轴经直齿轮同步驱动主履带（36节）与摆臂副履带（26节）1:1等线速滚动；空心外轴套筒经双列深沟球轴承隔离并由自锁蜗轮副独立驱动摆臂360°无限连续翻转，互不干涉、永不绕线。",
+  "design_purpose": "彻底解决爬楼排爆机器人摆臂360°连续翻折时电机线束缠绕拉断、末端悬臂惯量过大易撞毁及主副履带爬阶速差搓滑的工程痛点，实现行走与翻折完全解耦及断电自锁撑车。",
+  "key_formula": "v_main = v_flip = ω_in · R_s; ω_rel = ω_in − ω_arm; L_main = 36×36 = 1296 mm, L_flip = 26×36 = 936 mm",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

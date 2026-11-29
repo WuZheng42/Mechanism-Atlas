@@ -1,0 +1,23 @@
+{
+  "id": "20",
+  "slug": "mecanum-omni-wheel",
+  "title_zh": "麦克纳姆轮与全向轮系",
+  "title_en": "Mecanum & Omni Wheel",
+  "category": "机器人与具身智能 - 特种移动底盘机构",
+  "tags": [
+    "麦克纳姆轮",
+    "全向移动底盘",
+    "45度鼓形滚子",
+    "逆运动学",
+    "X/O型排布",
+    "AGV"
+  ],
+  "summary": "工业重载级四轮独立驱动麦克纳姆全向底盘，采用俯视 X 型（接地 O 型）对称排布的 45° 斜置真实鼓形自由滚子轮毂；通过四轮差速协同分解地面 45° 牵引力，实现直行、纯横移、45° 斜行与原地自转三自由度平面全向机动。",
+  "dof": 3,
+  "key_formula": "ω_i = (1 / R_w) · [v_x ± v_y ± (L_x + L_y) · ω_z]",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

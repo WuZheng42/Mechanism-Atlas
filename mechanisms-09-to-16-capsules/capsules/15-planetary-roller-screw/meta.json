@@ -1,0 +1,23 @@
+{
+  "id": "15",
+  "slug": "planetary-roller-screw",
+  "title_zh": "行星滚柱丝杠线性执行器",
+  "title_en": "Planetary Roller Screw Actuator",
+  "category": "机器人与具身智能 - 多自由度耦合与特种关节",
+  "tags": [
+    "行星滚柱丝杠",
+    "人形机器人线性关节",
+    "多头螺纹",
+    "线接触高推力密度",
+    "同步齿轮防打滑",
+    "零轴向窜动"
+  ],
+  "summary": "对标 Rollvis/SKF 标准式行星滚柱丝杠（24×10），由 5 头中心丝杠、6 根带 16 齿同步端齿的行星螺纹滚柱、80 齿内齿保持环与 5 头内螺纹外螺母组成；利用等螺旋升角无轴向窜动原理与近百处高密度线接触实现超高推力密度与长寿命直线输出。",
+  "dof": 1,
+  "key_formula": "z_n = (L / 2π) · θ_s,  θ_c = [d_s / 2(d_s + d_r)] · θ_s = (3/8) θ_s,  F = (2πη / L) · T",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

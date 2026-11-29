@@ -1,0 +1,130 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import Icon from '../components/Icon.astro';
+import { capsuleImage, capsules, countLabel, createSiteUrl, findCapsule, seriesCounts } from '../lib/catalog.js';
+import { copy, experimentPath, localizedPath } from '../lib/i18n.js';
+
+const { lang } = Astro.props;
+const t = copy[lang];
+const siteUrl = createSiteUrl(Astro.url.pathname);
+const catalog = siteUrl(localizedPath(lang, 'catalog'));
+const planetary = findCapsule('general', 'planetary-gear-reducer');
+const hero = planetary ?? capsules[0];
+const heroImage = capsuleImage(hero, planetary ? 'planetary' : undefined);
+const heroAlt = planetary ? t.heroAlt : lang === 'en' ? hero.titleEn : hero.title;
+const collections = [
+  {
+    series: 'general',
+    number: '01',
+    name: t.general,
+    english: 'GENERAL MECHANISMS',
+    description: t.generalDescription,
+    image: capsuleImage(findCapsule('general', 'delta-parallel-robot'), 'delta'),
+  },
+  {
+    series: 'tracked',
+    number: '02',
+    name: t.tracked,
+    english: 'TRACKED MECHANISMS',
+    description: t.trackedDescription,
+    image: capsuleImage(findCapsule('tracked', 'horstmann-horizontal-spring-bogie'), 'bogie'),
+  },
+];
+const suggestions = [
+  {
+    capsule: findCapsule('general', 'parallelogram-gripper'),
+    key: 'gripper',
+  },
+  {
+    capsule: findCapsule('general', 'delta-parallel-robot'),
+    key: 'delta',
+  },
+  {
+    capsule: findCapsule('tracked', 'quad-flipper-6track-rescue-robot'),
+    key: 'rescue',
+  },
+].map((item, index) => ({ ...item, title: t.suggestions[index][0], task: t.suggestions[index][1] })).filter(item => item.capsule);
+---
+<SiteLayout {lang} active="home" title={t.site} description={t.homeDescription}>
+  <div class="page-width">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="accent-rule"></span><span lang="en">INTERACTIVE ENGINEERING ATLAS</span></p>
+        <h1 id="hero-title"><span>{t.headline[0]}</span><span>{t.headline[1]}<span class="hero-period">{lang === 'en' ? '.' : '。'}</span></span></h1>
+        <p class="hero-description">{t.heroDescription}</p>
+        <div class="hero-actions">
+          <a class="button-primary" href={catalog}>{t.browse} <Icon name="arrow" size={20} /></a>
+          <a class="button-quiet" href={`${catalog}?series=tracked`}>{t.openTracked} <Icon name="diagonal" size={16} /></a>
+        </div>
+        <div class="hero-index">
+          <span><strong>{capsules.length}</strong>{' '}{t.mechanismUnit}</span><span class="index-divider"></span>
+          <span><strong>{countLabel(collections.length)}</strong>{' '}{t.seriesUnit}</span>
+        </div>
+      </div>
+
+      <figure class="hero-figure">
+        <div class="hero-image">
+          <div class="figure-index" aria-hidden="true"><span></span> FIG. 01</div>
+          {heroImage && <img src={siteUrl(heroImage)} alt={heroAlt} width="1088" height="680" fetchpriority="high" />}
+          <span class="figure-corner top-right" aria-hidden="true"></span>
+          <span class="figure-corner bottom-left" aria-hidden="true"></span>
+        </div>
+        <figcaption>
+          <div>
+            <span class="figure-title">{lang === 'en' ? hero?.titleEn : hero?.title}</span>
+            <span class="figure-secondary" lang={t.secondaryLang}>{lang === 'en' ? hero?.title : hero?.titleEn}</span>
+          </div>
+          {hero && <a class="figure-link" href={siteUrl(experimentPath(hero, lang))}>{t.openModel} <Icon name="diagonal" size={17} /></a>}
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="atlas-section collection-section" aria-labelledby="collection-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="section-number">01</span><span lang="en">COLLECTIONS</span></p>
+          <h2 id="collection-title">{t.explore}</h2>
+        </div>
+        <p>{t.exploreHint}</p>
+      </div>
+      <div class="collection-grid">
+        {collections.map(item =>
+          <a class={`collection-card theme-${item.series}`} href={`${catalog}?series=${item.series}`}>
+            <div class="collection-copy">
+              <div class="collection-label"><span>{item.number}</span><span lang="en">{item.english}</span></div>
+              <h3>{item.name}</h3>
+              <p>{item.description}</p>
+              <span class="collection-foot"><span>{seriesCounts[item.series]} {t.collectionCount}</span><Icon name="arrow" size={19} /></span>
+            </div>
+            {item.image && <img src={siteUrl(item.image)} alt="" width="1200" height="750" loading="lazy" decoding="async" />}
+          </a>
+        )}
+      </div>
+    </section>
+
+    <section class="atlas-section recommendation-section" aria-labelledby="recommendation-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="section-number">02</span><span lang="en">START HERE</span></p>
+          <h2 id="recommendation-title">{t.startHere}</h2>
+        </div>
+        <a class="text-link" href={catalog}>{t.seeAll} <Icon name="arrow" size={19} /></a>
+      </div>
+      <div class="recommendation-grid">
+        {suggestions.map(({ capsule, key, title, task }) => {
+          const image = capsuleImage(capsule, key);
+          return <a class="recommendation-card" href={siteUrl(experimentPath(capsule, lang))}>
+            <div class="recommendation-image">
+              {image && <img src={siteUrl(image)} alt="" width="1200" height="750" loading="lazy" decoding="async" />}
+              <span class="recommendation-number">{capsule.series === 'general' ? t.shortGeneral : t.shortTracked} · {capsule.number}</span>
+            </div>
+            <div class="recommendation-copy">
+              <div><h3>{title}</h3><p>{task}</p></div>
+              <Icon name="diagonal" size={21} />
+            </div>
+          </a>
+        })}
+      </div>
+    </section>
+  </div>
+</SiteLayout>

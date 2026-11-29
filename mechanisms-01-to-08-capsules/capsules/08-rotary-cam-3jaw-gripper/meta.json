@@ -1,0 +1,23 @@
+{
+  "id": "08",
+  "slug": "rotary-cam-3jaw-gripper",
+  "title_zh": "旋转凸轮盘三爪定心机构",
+  "title_en": "Slotted Rotary Cam 3-Jaw Gripper",
+  "category": "机器人与具身智能 - 末端执行器与夹爪",
+  "tags": [
+    "旋转凸轮盘",
+    "阿基米德螺旋槽",
+    "三爪定心",
+    "滚针从动销",
+    "T型导轨",
+    "同步夹爪"
+  ],
+  "summary": "单自由度三爪自动定心夹爪，通过带 3 条 120° 对称阿基米德螺旋槽的旋转凸轮盘驱动三颗滚针从动销与径向 T 型滑块，在 0°–90° 旋转行程内实现 Ø24–Ø72 mm 严格同步同心夹持。",
+  "dof": 1,
+  "key_formula": "r(θ) = r_0 + k·θ = 28 + (48/π)·θ,  α_p(θ) = arctan(k / r(θ))",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

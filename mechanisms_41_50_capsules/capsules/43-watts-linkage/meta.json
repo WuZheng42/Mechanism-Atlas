@@ -1,0 +1,22 @@
+{
+  "id": "43",
+  "slug": "watts-linkage",
+  "title_zh": "瓦特连杆与横向止推杆",
+  "title_en": "Watt's Linkage & Panhard Rod",
+  "category": "汽车与交通动力工程 - 转向与底盘悬架",
+  "tags": [
+    "瓦特连杆",
+    "Panhard止推杆",
+    "双纽线",
+    "直线机构",
+    "汽车悬架"
+  ],
+  "summary": "精确闭式建模瓦特连杆（喷砂铝副车架、钴蓝/锡青铜等长连杆、朱砂橙中央短摇臂与中心球轴承）及底部对比参考 Panhard 止推杆，3D 双纽线轨迹与 HUD 曲线实时放大对比二者 11.6 倍横向偏移误差差距。",
+  "dof": "1 (悬架垂直跳动)",
+  "key_formula": "Δx_Watt ≈ y_c³ / (4 L² r) ≪ Δx_Panhard ≈ y_c² / (2 L_p)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

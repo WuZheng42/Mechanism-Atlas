@@ -1,0 +1,23 @@
+{
+  "id": "03",
+  "slug": "wedge-cam-gripper",
+  "title_zh": "楔块滑槽式夹爪机构",
+  "title_en": "Wedge-Cam / T-Slot Gripper",
+  "category": "机器人与具身智能 - 末端执行器与夹爪",
+  "tags": [
+    "楔块增力",
+    "T型导槽",
+    "气动平行夹爪",
+    "斜面机械增益",
+    "高刚性",
+    "Schunk/SMC"
+  ],
+  "summary": "对标 Schunk/SMC 工业气动平行夹爪，采用底部气缸驱动 20° 双斜面楔块，在精密 T 型导槽内将短促轴向活塞推力转化为 2.19× 实际放大倍数的巨大横向夹持力。",
+  "dof": 1,
+  "key_formula": "F_grip = F_p / [2 tan(α + φ)], W(y_p) = W_max − 2 y_p tan α",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

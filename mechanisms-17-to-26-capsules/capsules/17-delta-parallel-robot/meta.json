@@ -1,0 +1,23 @@
+{
+  "id": "17",
+  "slug": "delta-parallel-robot",
+  "title_zh": "Delta高速并联拾取机构",
+  "title_en": "Delta Parallel Mechanism",
+  "category": "机器人与具身智能 - 多自由度耦合与特种关节",
+  "tags": [
+    "Delta机器人",
+    "并联机构",
+    "逆运动学",
+    "平行四边形支链",
+    "高速拾放",
+    "Adept Cycle"
+  ],
+  "summary": "对标 ABB IRB 360 / Fanuc M-1iA 的三自由度（3T）高速并联拾取机构；静平台 120° 均布三伺服驱动臂经三组双杆平行四边形碳纤支链耦合轻质动平台，实现门字形 3D 高速拾放轨迹与绝对水平姿态约束。",
+  "dof": 3,
+  "key_formula": "E_i cos(θ_i) + F_i sin(θ_i) + G_i = 0,  θ_i = atan2(F_i, E_i) + arccos(-G_i / √(E_i² + F_i²))",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "01-flat-oval-rigid-track",
+  "slug": "flat-oval-rigid-track",
+  "title_zh": "扁平椭圆刚性基础履带模块",
+  "title_en": "Flat Oval Rigid Track Module",
+  "category": "履带机械专题 - 外轮廓与基础轮系",
+  "tags": [
+    "四轮一带",
+    "扁平椭圆",
+    "后置驱动",
+    "紧边松边",
+    "刚性台车架"
+  ],
+  "summary": "标准四轮一带入门解剖标杆：后置12齿驱动链轮、前置丝杠张紧导向轮、4颗双片刚性负重轮、2颗托带轮与38节真滚动履带板，实时演示前进/倒车紧松边互换与各轮受力分工。",
+  "design_purpose": "通过标准四轮一带职责解耦（后驱、前张紧导向、底排多轮均载、顶排托带），将重型底盘接地比压降至轮胎的 1/5 以下并防止长履带下垂脱轨。",
+  "key_formula": "L_total = 2πR_s + 2L_c = N·p = 1900 mm; F_t = T_tight - T_slack",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

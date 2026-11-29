@@ -1,0 +1,23 @@
+{
+  "id": "28",
+  "slug": "corexy-belt-kinematics",
+  "title_zh": "CoreXY交叉同步带平面龙门机构",
+  "title_en": "CoreXY Crossed-Belt Kinematics",
+  "category": "工业自动化与智能制造 - 高速往复与平面龙门",
+  "tags": [
+    "CoreXY",
+    "交叉同步带",
+    "差动解耦",
+    "低惯量龙门",
+    "平面并联",
+    "高速定位"
+  ],
+  "summary": "四角固定双步进电机配上下错开 10 mm 的双闭环交叉同步带平面龙门，通过 A/B 双电机差动合成实现低惯量高速 XY 平面运动，消除横梁偏摆力矩。",
+  "dof": 2,
+  "key_formula": "Δx = ½(ΔA + ΔB),  Δy = ½(ΔA − ΔB)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

@@ -1,0 +1,68 @@
+---
+import Icon from '../components/Icon.astro';
+import { createSiteUrl } from '../lib/catalog.js';
+import { copy, htmlLang, localizedPath } from '../lib/i18n.js';
+import '../styles/site.css';
+
+const { title, description, active, lang } = Astro.props;
+const t = copy[lang];
+const siteUrl = createSiteUrl(Astro.url.pathname);
+const home = siteUrl(localizedPath(lang));
+const catalog = siteUrl(localizedPath(lang, 'catalog'));
+---
+<!doctype html>
+<html lang={htmlLang(lang)} id="top">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#f7f6f2" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" type="image/svg+xml" href={siteUrl('/atlas.svg')} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">{t.skip}</a>
+    <header class="site-header">
+      <div class="page-width header-inner">
+        <a class="brand" href={home} aria-label={`${t.site} · ${t.home}`}>
+          <span class="brand-mark"><Icon name="mark" size={25} /></span>
+          <span class="brand-text">
+            <span class="brand-title">{t.site}</span>
+            <span class="brand-caption" lang={t.secondaryLang}>{t.siteSecondary}</span>
+          </span>
+        </a>
+        <div class="header-actions">
+          <nav class="site-nav" aria-label={t.navLabel}>
+            <a href={home} aria-current={active === 'home' ? 'page' : undefined}>{t.home}</a>
+            <a href={catalog} aria-current={active === 'catalog' ? 'page' : undefined}>{t.catalog} <Icon name="diagonal" size={14} /></a>
+          </nav>
+          <nav class="language-switch" aria-label={t.language}>
+            <a lang="zh-CN" hreflang="zh-CN" href={siteUrl(localizedPath('zh', active))} data-language-link aria-current={lang === 'zh' ? 'true' : undefined}>中文</a>
+            <a lang="en" hreflang="en" href={siteUrl(localizedPath('en', active))} data-language-link aria-current={lang === 'en' ? 'true' : undefined} aria-label="English">EN</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main id="main-content" tabindex="-1">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="page-width footer-inner">
+        <div class="footer-identity">
+          <Icon name="mark" size={22} />
+          <span>{t.site} <small lang={t.secondaryLang}>{t.siteSecondary}</small></span>
+        </div>
+        <a class="back-to-top" href="#top">{t.top} <Icon name="up" size={16} /></a>
+      </div>
+    </footer>
+    <script is:inline>
+      // Reuse the standalone viewers' preference when changing languages here.
+      try {
+        localStorage.setItem('mechanism_lang', document.documentElement.lang === 'en' ? 'en' : 'zh');
+      } catch {
+        // Links carry the language explicitly when storage is unavailable.
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "id": "22",
+  "slug": "jansen-walking-linkage",
+  "title_zh": "仿生平面多连杆步行机构",
+  "title_en": "Jansen Walking Linkage",
+  "category": "机器人与具身智能 - 特种移动底盘机构",
+  "tags": [
+    "Jansen步行机构",
+    "平面多连杆",
+    "十三神圣数字",
+    "D形步态轨迹",
+    "仿生足式底盘",
+    "双曲拐错相"
+  ],
+  "summary": "严格采用 Theo Jansen 十三神圣数字比例的单曲轴双相位（180°错相）八杆步行机构，仅需 1 个旋转自由度即可合成 61.4% 近似平直支撑相与 38.6% 快速抬腿回程相的经典 D 形足端步态环。",
+  "dof": 1,
+  "key_formula": "F = 3(8 - 1) - 2 × 10 = 1,  β_stance = 61.4%",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

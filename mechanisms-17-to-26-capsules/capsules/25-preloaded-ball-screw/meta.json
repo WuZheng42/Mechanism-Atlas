@@ -1,0 +1,23 @@
+{
+  "id": "25",
+  "slug": "preloaded-ball-screw",
+  "title_zh": "滚珠丝杠与双螺母预紧消隙机构",
+  "title_en": "Ball Screw & Preloaded Nut",
+  "category": "工业自动化与智能制造 - 间歇分度与精密传动",
+  "tags": [
+    "滚珠丝杠",
+    "双螺母预紧",
+    "哥特式圆弧滚道",
+    "外循环返向管",
+    "零背隙消隙",
+    "精密直线进给"
+  ],
+  "summary": "对标 THK BNFN 3210 / HIWIN FDC 3210 的双螺母垫片预紧外循环滚珠丝杠（d0=32 mm, Ph=10 mm, Dw=6.35 mm）；通过锡青铜预紧垫片使前后螺母钢珠分别压紧哥特式滚道左右双侧面，彻底消除轴向背隙并将轴向刚度提升 2 倍以上。",
+  "dof": 1,
+  "key_formula": "z(θ) = (P_h / 2π) · θ,  η = tan(λ) / tan(λ + ρ') ≈ 94.9%",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

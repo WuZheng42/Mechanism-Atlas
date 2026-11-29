@@ -1,0 +1,22 @@
+{
+  "id": "19-articulated-dual-unit-track",
+  "slug": "articulated-dual-unit-track",
+  "title_zh": "双节四履带液压折腰铰接全地形车（Bv206）",
+  "title_en": "Articulated Dual-Unit Track (Bv206)",
+  "category": "履带机械专题 - 机器人爬楼与特种变构",
+  "tags": [
+    "Bv206极地车",
+    "双节四履带",
+    "液压折腰转向",
+    "十字万向铰接",
+    "零差速搓地"
+  ],
+  "summary": "对标瑞典 Hägglunds Bv206 极地全地形车，精细建模前后两节四履带车体（4×30=120节宽幅真滚动履带）、中心三自由度十字万向节、纵向贯穿传动轴与左右双推拉转向液压缸，活塞杆随折腰角（±38°）与俯仰/扭转（±18°）实时精确伸缩对准铰点，直观展现泥雪地零差速搓地转向。",
+  "design_purpose": "彻底解决传统单节双履带车辆在深雪与沼泽泥炭地中差速滑移转向撕裂地面、能耗暴增、单侧制动易陷车及刚性长履带难以贴合凹凸雪丘的工程痛点。",
+  "key_formula": "R_turn = L_unit / (2 sin(δ/2)); L_cyl(±38°) ∈ [167.2, 301.4] mm; 4 × 30 = 120 links",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

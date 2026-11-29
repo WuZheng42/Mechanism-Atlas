@@ -1,0 +1,22 @@
+{
+  "id": "02-ramped-boat-track",
+  "slug": "ramped-boat-track",
+  "title_zh": "前翘舟形爬障履带模块",
+  "title_en": "Ramped-Front Boat Track Module",
+  "category": "履带机械专题 - 外轮廓与基础轮系",
+  "tags": [
+    "舟形履带",
+    "35°接近角",
+    "台阶爬障",
+    "前翘导向轮",
+    "力学分解"
+  ],
+  "summary": "前端导向轮抬高形成精确35°爬障接近角（舟形轮廓），配置后置12齿驱动轮、底排4颗负重轮与斜置缓冲张紧器，配合半透明台阶障碍物与接近滑块演示斜边咬阶抬升分力原理。",
+  "design_purpose": "通过抬高前端导向轮拉出35°爬坡斜边，解决扁平履带正面顶死垂直台阶的痛点，将履带牵引力高效分解为向上攀爬分力。",
+  "key_formula": "F_up = N(μ·sinα + cosα), α = 35°, L_total = 40×50 = 2000 mm",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

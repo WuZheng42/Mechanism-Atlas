@@ -1,0 +1,22 @@
+{
+  "id": "24-dual-path-planetary-track-steering",
+  "slug": "dual-path-planetary-track-steering",
+  "title_zh": "单动力双流汇流行星差速转向箱",
+  "title_en": "Dual-Path Hydrostatic-Planetary Steering",
+  "category": "履带机械专题 - 张紧防脱与转向系统",
+  "tags": [
+    "双流汇流转向",
+    "渐开线行星排",
+    "零速转向轴",
+    "反向惰轮",
+    "原地中心反旋"
+  ],
+  "summary": "完整构建重型高速履带车双流汇流行星差速转向箱：前侧直行主输入轴同步驱动左右两套渐开线行星排齿圈（Z_s=18, Z_p=15, Z_r=48），后侧零速转向轴经左侧直啮与右侧反向惰轮向左右太阳轮输入等大反向转速，双滑块实时驱动两侧示意履带演示零动力中断缓弯与原地中心反旋。",
+  "design_purpose": "彻底解决重型高速履带车传统离合器-制动器转向时动力腰斩、制动片严重过热烧毁且无法原地中心转向的痛点，实现直行纯机械高效率传递、转向内侧再生功率无损回收与零半径原地反旋。",
+  "key_formula": "ω_L = α·ω_drive + β·ω_steer, ω_R = α·ω_drive − β·ω_steer (α=16/55, β=9/44)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

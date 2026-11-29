@@ -1,0 +1,22 @@
+{
+  "id": "45",
+  "slug": "miura-ori-deployable",
+  "title_zh": "三浦折纸与空间可展桁架机构",
+  "title_en": "Miura-Ori Origami & Deployable Truss",
+  "category": "航空航天与精密医疗 - 微纳与空间机构",
+  "tags": [
+    "三浦折纸",
+    "Miura-Ori",
+    "空间可展机构",
+    "单自由度",
+    "负泊松比"
+  ],
+  "summary": "对标 JAXA SFU / NASA JPL 空间可展太阳能电池阵，精确构建 4×4 平行四边形刚性折板阵列与单点线性丝杠驱动底座，严格遵循三维刚性折纸闭式运动学方程实现 0%–100% 全程零穿模同步折展。",
+  "dof": "1 (全局同步刚性折展)",
+  "key_formula": "A(θ)/A_0 = sin(θ),  cos(γ)·cos(ψ) = cos(α)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

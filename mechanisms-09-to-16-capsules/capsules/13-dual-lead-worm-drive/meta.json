@@ -1,0 +1,23 @@
+{
+  "id": "13",
+  "slug": "dual-lead-worm-drive",
+  "title_zh": "双导程与包络蜗轮蜗杆机构",
+  "title_en": "Dual-Lead / Enveloping Worm Drive",
+  "category": "机器人与具身智能 - 核心精密减速器",
+  "tags": [
+    "双导程蜗杆",
+    "环面包络蜗轮",
+    "机械自锁",
+    "轴向消隙",
+    "精密减速器",
+    "交错轴传动"
+  ],
+  "summary": "24:1 空间 90° 交错轴双导程与环面包络蜗轮蜗杆精密减速器，单头小导程角（γ=4.80° < φv=6.84°）实现断电机械自锁，左右齿面导程微差配合双列推力轴承座与消隙垫片实现不改中心距的轴向微移零背隙调节。",
+  "dof": 1,
+  "key_formula": "i = Z_2 / Z_1 = 24,  γ = arctan(Z_1 m / d_1) = 4.80° < φ_v,  j(V) = j_0 - k_j · V",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

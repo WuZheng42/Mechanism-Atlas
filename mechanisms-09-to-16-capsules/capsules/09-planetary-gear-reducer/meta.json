@@ -1,0 +1,23 @@
+{
+  "id": "09",
+  "slug": "planetary-gear-reducer",
+  "title_zh": "行星齿轮减速器",
+  "title_en": "Planetary Gear Reducer",
+  "category": "机器人与具身智能 - 核心精密减速器",
+  "tags": [
+    "行星齿轮",
+    "渐开线齿廓",
+    "同轴分流",
+    "次摆线轨迹",
+    "精密减速器",
+    "2K-H"
+  ],
+  "summary": "5:1 单级 2K-H 渐开线行星齿轮减速器，内齿圈固定、太阳轮输入、双壁笼式行星架输出；通过三颗 120° 均布行星轮实现同轴功率分流与径向力自平衡。",
+  "dof": 1,
+  "key_formula": "i = 1 + Z_r / Z_s = 1 + 72 / 18 = 5",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

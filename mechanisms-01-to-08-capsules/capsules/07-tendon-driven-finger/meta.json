@@ -1,0 +1,23 @@
+{
+  "id": "07",
+  "slug": "tendon-driven-finger",
+  "title_zh": "腱绳驱动与鲍登线灵巧手指",
+  "title_en": "Tendon-Driven & Bowden Cable Finger",
+  "category": "机器人与具身智能 - 末端执行器与夹爪",
+  "tags": [
+    "腱绳驱动",
+    "鲍登线",
+    "灵巧手",
+    "拮抗拉索",
+    "微型导轮",
+    "耦合屈伸"
+  ],
+  "summary": "仿生灵巧手三节耦合指骨机构，采用前臂远置双槽拮抗绞盘与鲍登线导管，将驱动质量后移，通过屈肌(橙红)/伸肌(钴蓝)双拉索绕过三关节同轴微型青铜导轮与复位扭簧实现低惯量、零松弛精准屈伸。",
+  "dof": 1,
+  "key_formula": "ΔL = r_p1·θ_1 + r_p2·θ_2 + r_p3·θ_3 = R_w·θ_w,  T_out = T_in·e^(-μΦ)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

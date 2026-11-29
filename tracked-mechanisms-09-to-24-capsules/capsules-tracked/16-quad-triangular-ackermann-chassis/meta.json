@@ -1,0 +1,22 @@
+{
+  "id": "16-quad-triangular-ackermann-chassis",
+  "slug": "quad-triangular-ackermann-chassis",
+  "title_zh": "四角独立三角履带阿克曼转向底盘",
+  "title_en": "Quad Triangular Pods with Ackermann Steering",
+  "category": "履带机械专题 - 张紧防脱与转向系统",
+  "tags": [
+    "阿克曼转向",
+    "四角三角履带",
+    "球笼等速半轴",
+    "高置驱动轮",
+    "独立俯仰贴地"
+  ],
+  "summary": "在鹅颈收窄四驱梯形底盘四角装配4套独立高置驱动等腰三角履带模块（4×34=136节真滚动履带），前桥接入齿条式阿克曼转向梯形与球笼等速万向节半轴：满舵内角34.2°>外角23.6°精准交汇于同一转向瞬心ICR，且四模块过坡可绕顶轴±18°独立俯仰贴地。",
+  "design_purpose": "彻底解决传统双履带差速滑移转向搓地打滑、能耗高、撕裂路面及刚性长履带难以贴合复杂起伏坡面的痛点，实现四履带精准无搓地转向与全地形独立贴地。",
+  "key_formula": "cot δ_out − cot δ_in = T / L = 620 / 760 = 0.816; L_pod = 34 × 38 = 1292.0 mm",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

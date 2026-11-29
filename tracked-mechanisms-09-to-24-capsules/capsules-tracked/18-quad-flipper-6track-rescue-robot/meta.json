@@ -1,0 +1,22 @@
+{
+  "id": "18-quad-flipper-6track-rescue-robot",
+  "slug": "quad-flipper-6track-rescue-robot",
+  "title_zh": "六履带四摆臂全姿态越障机器人底盘",
+  "title_en": "Quad-Flipper 6-Track Rescue Chassis",
+  "category": "履带机械专题 - 机器人爬楼与特种变构",
+  "tags": [
+    "六履带四摆臂",
+    "救援机器人底盘",
+    "五态一键变构",
+    "质心稳定多边形",
+    "倒扣自翻正"
+  ],
+  "summary": "对标 Quince / Telemax 核废墟搜救底盘，集成双主履带（2×34节）与前后四条独立可控同轴摆臂（4×22节，共156节真滚动履带），内置低矮钻缝、爬楼梯咬阶、跨深沟桥接、四臂撑起抬高视野与倒扣自翻正5大战术形态一键平滑切换，并在HUD实时投影支承多边形与质心稳定裕度。",
+  "design_purpose": "突破传统双履带或单前摆臂机器人爬陡梯易后翻、跨宽沟受限、低矮视野受阻及翻车失能的局限，以四摆臂对称协同变构实现全地形越障、自主顶升观察与倒扣自翻正。",
+  "key_formula": "S_min = min dist(p_cg, ∂P_sup); L_eff = D + 2·L_flip·cos θ (418 → 896 mm); 2×34 + 4×22 = 156 links",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

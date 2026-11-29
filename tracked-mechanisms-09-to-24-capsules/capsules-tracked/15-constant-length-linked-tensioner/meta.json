@@ -1,0 +1,22 @@
+{
+  "id": "15-constant-length-linked-tensioner",
+  "slug": "constant-length-linked-tensioner",
+  "title_zh": "等周长连杆联动恒张力履带模块",
+  "title_en": "Constant-Length Linked-Tensioner Track",
+  "category": "履带机械专题 - 张紧防脱与转向系统",
+  "tags": [
+    "等周长履带",
+    "连杆补偿张紧",
+    "偏心摆臂导向轮",
+    "恒张力防脱轨",
+    "四连杆联动"
+  ],
+  "summary": "在前端导向轮偏心摆臂与1号承重负重轮摇臂之间接入花兰式机械补偿四连杆：当1号负重轮压障剧烈上跳75 mm导致无补偿周长骤降22.49 mm时，连杆同步向外推出导向轮，将49节履带总周长波动锁死在±0.28 mm（0.013%）以内，并在HUD实时对比恒定与跌落曲线。",
+  "design_purpose": "解决高速越野履带在首轮剧烈压障压缩时包络周长骤缩引发的动态松弛、跳齿与脱轨痛点，通过纯机械四连杆实现零延迟被动等周长张紧补偿。",
+  "key_formula": "L₀ = 49 × 45 = 2205.0 mm; |ΔL_comp| ≤ 0.28 mm vs ΔL_uncomp = −22.49 mm",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

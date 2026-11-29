@@ -1,0 +1,84 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import Icon from '../components/Icon.astro';
+import CapsuleCard from '../components/CapsuleCard.astro';
+import { capsules, createSiteUrl, seriesCounts } from '../lib/catalog.js';
+import { categoryLabel, copy, localizedPath } from '../lib/i18n.js';
+import catalogClient from '../scripts/catalog-client.js?raw';
+
+const { lang } = Astro.props;
+const t = copy[lang];
+const siteUrl = createSiteUrl(Astro.url.pathname);
+const groups = [
+  { key: 'all', title: t.all, count: capsules.length },
+  { key: 'general', title: t.filterGeneral, count: seriesCounts.general },
+  { key: 'tracked', title: t.filterTracked, count: seriesCounts.tracked },
+];
+const categories = Array.from(new Set(capsules.map(item => item.filterCategory)))
+  .sort((a, b) => categoryLabel(a, lang).localeCompare(categoryLabel(b, lang), lang === 'en' ? 'en' : 'zh-CN'));
+---
+<SiteLayout {lang} active="catalog" title={`${t.catalog} · ${t.site}`} description={t.catalogDescription}>
+  <div class="page-width catalog-page" data-catalog>
+    <header class="catalog-header">
+      <div>
+        <p class="eyebrow"><span class="accent-rule"></span><span lang="en">THE MECHANISM INDEX</span></p>
+        <h1>{t.catalog}<span>{lang === 'en' ? '.' : '。'}</span></h1>
+        <p>{t.catalogDescription}</p>
+      </div>
+      <div class="catalog-total" aria-hidden="true">
+        <span>{capsules.length}</span>
+        <span lang="en">MECHANISMS</span>
+      </div>
+    </header>
+
+    <form class="catalog-filters" role="search" aria-label={t.filters} action={siteUrl(localizedPath(lang, 'catalog'))}>
+      <div class="search-row">
+        <label class="search-field">
+          <Icon name="search" size={21} />
+          <span class="sr-only">{t.search}</span>
+          <input type="search" name="q" data-search-input placeholder={t.searchPlaceholder} maxlength="120" autocomplete="off" />
+        </label>
+        <label class="category-field">
+          <span class="sr-only">{t.filterCategory}</span>
+          <select data-category-select name="category">
+            <option value="">{t.allCategories}</option>
+            {categories.map(category => <option value={category}>{categoryLabel(category, lang)}</option>)}
+          </select>
+          <Icon name="chevron" size={18} />
+        </label>
+      </div>
+      <div class="filter-row">
+        <div class="series-filter" role="group" aria-label={t.series}>
+          {groups.map(({ key, title, count }) =>
+            <button type="button" data-series-filter={key} aria-pressed={key === 'all' ? 'true' : 'false'}>
+              {title}<span class="filter-count">{count}</span>
+            </button>
+          )}
+        </div>
+        <button class="reset-filter" type="button" data-clear-filters hidden>
+          {t.clear} <Icon name="close" size={15} />
+        </button>
+      </div>
+    </form>
+
+    <section class="catalog-results" aria-label={t.results}>
+      <div class="catalog-result-bar">
+        <p class="result-count" data-result-count role="status" aria-atomic="true">
+          {t.showing} <strong>{capsules.length}</strong> <span data-result-unit data-singular={t.resultSingular} data-plural={t.resultUnit}>{capsules.length === 1 ? t.resultSingular : t.resultUnit}</span>
+        </p>
+        <span class="catalog-order" aria-hidden="true">{t.order}</span>
+      </div>
+      <noscript><p class="no-script-notice">{t.noScript}</p></noscript>
+      <div class="catalog-empty" data-empty-state hidden>
+        <div class="empty-icon"><Icon name="search" size={28} /></div>
+        <h2>{t.emptyTitle}</h2>
+        <p>{t.emptyBody}</p>
+        <button class="button-primary" type="button" data-reset-empty>{t.clear} <Icon name="arrow" size={18} /></button>
+      </div>
+      <ul class="catalog-grid" aria-label={t.list}>
+        {capsules.map((capsule, index) => <CapsuleCard {capsule} {lang} eager={index < 3} />)}
+      </ul>
+    </section>
+  </div>
+  <script is:inline set:html={catalogClient}></script>
+</SiteLayout>

@@ -1,0 +1,22 @@
+{
+  "id": "03-elevated-sprocket-triangular-pod",
+  "slug": "elevated-sprocket-triangular-pod",
+  "title_zh": "高置驱动轮等腰三角履带模块",
+  "title_en": "Elevated-Sprocket Triangular Track Pod",
+  "category": "履带机械专题 - 外轮廓与基础轮系",
+  "tags": [
+    "等腰三角履带",
+    "高置驱动轮",
+    "Mattracks",
+    "被动俯仰",
+    "螺旋弹簧悬挂"
+  ],
+  "summary": "对标Mattracks与High-Drive推土机经典等腰三角模块：顶置16齿大直径驱动轮远离泥水冲击，底部对称双导向轮+水平张紧器+3颗动态螺旋弹簧负重轮，支持-18°至+18°坡面自由点头贴合演示。",
+  "design_purpose": "将大直径驱动轮高置顶点以物理隔离地面泥水与冲击载荷，并利用绕顶轴自由俯仰与底部弹簧承重实现全地形坡面被动贴地。",
+  "key_formula": "∑M_O = (N_f − N_r)·d_arm − F_t·H_s = 0; L_total = 36×50 = 1800 mm",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

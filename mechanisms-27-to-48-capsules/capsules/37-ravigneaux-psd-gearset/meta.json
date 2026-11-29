@@ -1,0 +1,23 @@
+{
+  "id": "37",
+  "slug": "ravigneaux-psd-gearset",
+  "title_zh": "复合行星齿轮组与混动功率分流机构",
+  "title_en": "Ravigneaux & PSD Power-Split Gearset",
+  "category": "汽车与交通动力工程 - 动力分流与差速传动",
+  "tags": [
+    "功率分流",
+    "行星齿轮",
+    "e-CVT",
+    "转速杠杆图",
+    "混动变速桥",
+    "拉维娜行星排"
+  ],
+  "summary": "对标丰田 THS-II 的混动功率分流行星排（发动机接行星架、MG1 接太阳轮、MG2 接内齿圈，ρ = 30/78），支持纯电 EV、混动巡航与急加速三模式切换，并在 HUD 中同步绘制实时转速杠杆图（Nomograph）揭示 e-CVT 无级调速原理。",
+  "dof": 2,
+  "key_formula": "ω_MG1 = 3.6 ω_ENG − 2.6 ω_MG2",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

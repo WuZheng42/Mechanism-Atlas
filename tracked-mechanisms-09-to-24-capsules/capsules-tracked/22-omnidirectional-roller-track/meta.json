@@ -1,0 +1,22 @@
+{
+  "id": "22-omnidirectional-roller-track",
+  "slug": "omnidirectional-roller-track",
+  "title_zh": "侧向自由滚子全向履带机构",
+  "title_en": "Omnidirectional Roller-Track Mechanism",
+  "category": "履带机械专题 - 机器人爬楼与特种变构",
+  "tags": [
+    "全向履带",
+    "鼓形自由滚子",
+    "正交四履带底盘",
+    "零摩擦横移自转",
+    "地面合力矢量"
+  ],
+  "summary": "在每节履带链板外侧集成轴线平行于运行方向的鼓形自由滚子（4×22=88节链板+88只独立自转鼓形滚子），采用正交四履带周界底盘布置，支持一键切换“纵向爬障直行 / 纯横向平移 / 原地零摩擦自转 / 45°全向斜移”并实时叠加地面合力与力偶矢量。",
+  "design_purpose": "打破传统双履带无法横移且差速搓地损毁路面的桎梏，同时克服普通全向轮越障能力弱的短板，实现履带级爬障与全向轮级零半径机动的融合。",
+  "key_formula": "v_0,1 = v_x ∓ ω_y R_pod; v_2,3 = v_z ± ω_y R_pod; ω_roller = v_⊥ / r_roller",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

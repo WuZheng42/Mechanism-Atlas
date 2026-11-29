@@ -1,0 +1,23 @@
+{
+  "id": "47",
+  "slug": "swiss-lever-escapement",
+  "title_zh": "机械钟表瑞士杠杆式擒纵机构",
+  "title_en": "Swiss Lever Escapement & Balance Wheel",
+  "category": "航空航天与精密医疗 - 精密计时与精巧机构",
+  "tags": [
+    "瑞士杠杆擒纵",
+    "摆轮游丝",
+    "红宝石瓦片",
+    "等时谐振",
+    "精密计时",
+    "机械钟表"
+  ],
+  "summary": "15 齿俱乐部尖齿擒纵轮、镶嵌半透明合成红宝石进出瓦片的锚形擒纵叉、双圆盘钉与 5.5 圈蓝钢游丝摆轮；支持 0.05x 超慢动作特写观察“锁止→释放→冲面传能→下落安全锁止”纯机械时间分割节拍。",
+  "dof": 1,
+  "key_formula": "T = 2π √(I_B / k_s),  Δθ_E = 360° / (2 Z_E) = 12° / beat",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

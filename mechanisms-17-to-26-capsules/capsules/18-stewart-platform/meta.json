@@ -1,0 +1,23 @@
+{
+  "id": "18",
+  "slug": "stewart-platform",
+  "title_zh": "Stewart六自由度并联机构",
+  "title_en": "Stewart-Gough Platform",
+  "category": "机器人与具身智能 - 多自由度耦合与特种关节",
+  "tags": [
+    "并联机构",
+    "六自由度",
+    "Stewart平台",
+    "逆运动学",
+    "电动缸",
+    "6-UPS"
+  ],
+  "summary": "对标 PI H-840 / Moog 六足平台的 6-UPS 并联六自由度机构，上下半对称 3-3 截角六边形平台错角 60° 布置，由 6 根独立伸缩伺服电动缸经闭式向量逆运动学同步驱动，实现空间 X/Y/Z 平移与 Roll/Pitch/Yaw 姿态复合运动。",
+  "dof": 6,
+  "key_formula": "L_i = ||p + R a_i - b_i||_2 (i = 1..6)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}
