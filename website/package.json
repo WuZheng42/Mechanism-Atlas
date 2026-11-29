@@ -9,7 +9,8 @@
     "preview": "astro preview",
     "prepare:site": "node scripts/prepare-site.mjs",
     "thumbnails": "node scripts/capture-thumbnails.mjs",
-    "verify": "node scripts/verify-site.mjs"
+    "verify": "node scripts/verify-site.mjs",
+    "verify:mobile": "node scripts/verify-mobile-labs.mjs"
   },
   "dependencies": {
     "astro": "7.4.13",

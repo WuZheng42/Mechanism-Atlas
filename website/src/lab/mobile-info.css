@@ -1,0 +1,177 @@
+#atlas-mobile-info-bar { display: none; }
+
+html[data-atlas-mobile-lab] {
+  --atlas-mobile-edge: 10px;
+  --atlas-mobile-top: max(8px, env(safe-area-inset-top));
+  --atlas-mobile-bottom: max(8px, env(safe-area-inset-bottom));
+}
+
+/* Some capsule themes set their palette on body rather than html. */
+html[data-atlas-mobile-lab] body {
+  --atlas-mobile-panel: var(--panel-strong, var(--panel, var(--glass-bg-strong, var(--glass-bg, var(--atlas-mobile-panel-fallback, rgba(248, 249, 251, .94))))));
+  --atlas-mobile-text: var(--text-primary, var(--text, var(--atlas-mobile-text-fallback, #262b32)));
+  --atlas-mobile-line: var(--border, var(--glass-border, rgba(90, 99, 114, .24)));
+}
+html[data-atlas-mobile-lab][data-theme="dark"] body,
+html[data-atlas-mobile-lab] body:is(.dark, .dark-theme, [data-theme="dark"]) {
+  --atlas-mobile-panel-fallback: rgba(28, 31, 38, .95);
+  --atlas-mobile-text-fallback: #f1f4f9;
+}
+
+html[data-atlas-mobile-lab] :is(#top-actions, .teaching-actions)[data-atlas-mobile-actions] {
+  top: var(--atlas-mobile-top);
+  right: var(--atlas-mobile-edge);
+  left: var(--atlas-mobile-edge);
+  max-width: none;
+  box-sizing: border-box;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 5px;
+  pointer-events: none;
+}
+html[data-atlas-mobile-lab] [data-atlas-mobile-actions] > * { pointer-events: auto; }
+
+html[data-atlas-mobile-lab] :is(#drawer-toggle, #btn-drawer)[data-atlas-mobile-drawer-toggle] {
+  min-height: 36px;
+  max-width: 100%;
+  padding-inline: 9px;
+  font-size: 0;
+  gap: 0;
+}
+
+/* Keep each viewer's full accessible name and original click handler. */
+html[data-atlas-mobile-lab] [data-atlas-mobile-drawer-toggle]::after {
+  content: '原理';
+  font-size: 12px;
+}
+html[data-atlas-mobile-lab]:is([lang^="en"], [data-lang="en"]) [data-atlas-mobile-drawer-toggle]::after {
+  content: 'Principles';
+}
+
+html[data-atlas-mobile-lab] #atlas-mobile-info-bar {
+  position: fixed;
+  z-index: 30;
+  top: calc(var(--atlas-actions-end, 48px) + 7px);
+  left: var(--atlas-mobile-edge);
+  right: var(--atlas-mobile-edge);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 3px 0 10px;
+  border: 1px solid var(--atlas-mobile-line);
+  border-radius: 11px;
+  background: var(--atlas-mobile-panel);
+  color: var(--atlas-mobile-text);
+}
+
+.atlas-mobile-info-title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 680;
+  line-height: 1.3;
+}
+
+#atlas-mobile-info-toggle {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 42px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+#atlas-mobile-info-toggle > :first-child { font-size: 16px; line-height: 1; }
+#atlas-mobile-info-toggle:focus-visible { outline: 2px solid var(--accent, #df5636); outline-offset: -3px; }
+
+html[data-atlas-mobile-lab]:not([data-atlas-mobile-expanded]) :is([data-atlas-mobile-identity], [data-atlas-mobile-hud]),
+html[data-atlas-mobile-lab][data-atlas-mobile-drawer-open] :is([data-atlas-mobile-identity], [data-atlas-mobile-hud]) {
+  display: none !important;
+}
+
+html[data-atlas-mobile-lab] :is(#header-card, #top-left-card, #top-badge, #top-header, .identity-card, .identity-badge)[data-atlas-mobile-identity] {
+  top: calc(var(--atlas-bar-end, 100px) + 7px);
+  left: var(--atlas-mobile-edge);
+  right: var(--atlas-mobile-edge);
+  max-width: none;
+  width: auto;
+  margin: 0;
+  box-sizing: border-box;
+  padding: 8px 10px;
+}
+
+/* The current-language title already appears in the mobile bar. */
+html[data-atlas-mobile-lab] [data-atlas-mobile-identity] :is(h1, .title-zh, .title-en, .subtitle-en, .en) {
+  display: none !important;
+}
+
+html[data-atlas-mobile-lab] :is(#bottom-left-wrap, #hud-panel, #hud-card, .left-stack, .hud-stack)[data-atlas-mobile-hud] {
+  left: var(--atlas-mobile-edge);
+  bottom: var(--atlas-dock-clearance, 152px);
+  max-width: calc(100vw - 2 * var(--atlas-mobile-edge));
+  max-height: max(0px, calc(100vh - var(--atlas-dock-clearance, 152px) - var(--atlas-identity-end, 130px) - 8px));
+  max-height: max(0px, calc(100dvh - var(--atlas-dock-clearance, 152px) - var(--atlas-identity-end, 130px) - 8px));
+  box-sizing: border-box;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+html[data-atlas-mobile-lab] [data-atlas-mobile-hud] > * { flex-shrink: 0; }
+
+/* Even older capsules keep their existing three rows usable on a phone. */
+html[data-atlas-mobile-lab] body :is(#control-dock, #dock, .control-dock, .dock)[data-atlas-mobile-dock] {
+  inset: auto var(--atlas-mobile-edge) var(--atlas-mobile-bottom) var(--atlas-mobile-edge) !important;
+  width: auto !important;
+  min-width: 0;
+  max-width: none !important;
+  box-sizing: border-box;
+  transform: none;
+  transition: none;
+  padding: 5px 7px;
+  gap: 4px;
+}
+html[data-atlas-mobile-lab] [data-atlas-mobile-dock] .dock-row {
+  justify-content: safe center;
+  flex-wrap: nowrap;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+}
+html[data-atlas-mobile-lab] [data-atlas-mobile-dock] .dock-row > * { flex-shrink: 0; }
+/* Keep playback and phase at the start of the row before extra controls. */
+html[data-atlas-mobile-lab] [data-atlas-mobile-dock] .dock-row > #btn-play { order: -2; }
+html[data-atlas-mobile-lab] [data-atlas-mobile-dock] .dock-row >
+  :has(:is(#sl-phase, #slider-phase, #sld-phase, [data-teaching-range="phase"])) { order: -1; }
+html[data-atlas-mobile-lab] [data-atlas-mobile-dock] :is(#sl-phase, #slider-phase, #sld-phase, [data-teaching-range="phase"]) {
+  width: clamp(56px, 23vw, 135px);
+  min-width: 48px;
+}
+
+html[data-atlas-mobile-lab] :is(#drawer, #knowledge-drawer)[data-atlas-mobile-drawer] {
+  top: calc(var(--atlas-bar-end, 100px) + 7px);
+  right: var(--atlas-mobile-edge);
+  bottom: var(--atlas-dock-clearance, 152px);
+  max-width: calc(100vw - 2 * var(--atlas-mobile-edge));
+}
+html[data-atlas-mobile-lab] [data-atlas-mobile-drawer].collapsed { visibility: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-atlas-mobile-lab] [data-atlas-mobile-drawer] { transition: none; }
+}

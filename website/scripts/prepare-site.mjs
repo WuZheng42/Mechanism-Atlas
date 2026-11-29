@@ -4,6 +4,7 @@ import {
 import path from 'node:path';
 import { zipSync } from 'fflate';
 import { readCapsules, websiteRoot } from './content.mjs';
+import { addMobileLabInfo } from './mobile-lab.mjs';
 
 const maxAsset = 25 * 1024 * 1024;
 const generated = path.join(websiteRoot, '.generated');
@@ -60,18 +61,20 @@ for (const capsule of capsules) {
   checkSize(assetPaths.html);
   checkSize(assetPaths.glb);
   copyFileSync(assetPaths.glb, path.join(destination, 'model.glb'));
+  let page = readFileSync(assetPaths.html, 'utf8');
   if (statSync(assetPaths.step).size <= maxAsset) {
     copyFileSync(assetPaths.step, path.join(destination, 'model.step'));
-    copyFileSync(assetPaths.html, path.join(destination, 'index.html'));
   } else {
     const step = readFileSync(assetPaths.step);
     const archive = path.join(destination, 'model.step.zip');
     writeFileSync(archive, zipSync({ 'model.step': step }, { level: 6 }));
     checkSize(archive);
-    writeFileSync(path.join(destination, 'index.html'),
-      pointStepDownloadAtZip(readFileSync(assetPaths.html, 'utf8'), id, capsule.slug));
+    page = pointStepDownloadAtZip(page, id, capsule.slug);
     archives.push(id);
   }
+  const outputHtml = path.join(destination, 'index.html');
+  writeFileSync(outputHtml, addMobileLabInfo(page, capsule));
+  checkSize(outputHtml);
 }
 
 const published = capsules.map(({ assetPaths: _, thumbnail, ...capsule }) => ({

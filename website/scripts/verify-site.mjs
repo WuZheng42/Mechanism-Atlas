@@ -25,18 +25,23 @@ for (const file of listFiles(dist)) assert.ok(statSync(file).size <= maxAsset, `
 for (const capsule of capsules) {
   const destination = path.join(dist, 'lab', capsule.id);
   const original = readFileSync(capsule.assetPaths.html);
-  const published = readFileSync(path.join(destination, 'index.html'));
+  const published = readFileSync(path.join(destination, 'index.html'), 'utf8');
+  assert.match(published, /<style id="atlas-mobile-lab-style">/);
+  assert.match(published, /<script id="atlas-mobile-lab-script">/);
+  const withoutMobileInfo = published
+    .replace(/<style id="atlas-mobile-lab-style">[\s\S]*?<\/style>/, '')
+    .replace(/<script id="atlas-mobile-lab-script">[\s\S]*?<\/script>/, '');
+  const originalEmbedded = original.toString().match(embeddedModel)?.[0];
+  assert.ok(originalEmbedded, `找不到嵌入模型：${capsule.id}`);
+  assert.equal(published.match(embeddedModel)?.[0], originalEmbedded);
   const originalStep = readFileSync(capsule.assetPaths.step);
   if (originalStep.length > maxAsset) {
     const zip = unzipSync(readFileSync(path.join(destination, 'model.step.zip')));
     assert.ok(Buffer.from(zip['model.step']).equals(originalStep), `ZIP 内容错误：${capsule.id}`);
     assert.ok(!existsSync(path.join(destination, 'model.step')));
-    const originalEmbedded = original.toString().match(embeddedModel)?.[0];
-    assert.ok(originalEmbedded, `找不到嵌入模型：${capsule.id}`);
-    assert.equal(published.toString().match(embeddedModel)?.[0], originalEmbedded);
-    assert.match(published.toString(), /href="model\.step\.zip"/);
+    assert.match(withoutMobileInfo, /href="model\.step\.zip"/);
   } else {
-    assert.ok(original.equals(published), `原始实验页应原样发布：${capsule.id}`);
+    assert.ok(original.equals(Buffer.from(withoutMobileInfo)), `除手机界面外，不应改动实验页：${capsule.id}`);
     assert.ok(readFileSync(path.join(destination, 'model.step')).equals(originalStep));
   }
   assert.ok(readFileSync(path.join(destination, 'model.glb')).equals(readFileSync(capsule.assetPaths.glb)));
