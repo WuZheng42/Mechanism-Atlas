@@ -9,6 +9,7 @@ const t = copy[lang];
 const siteUrl = createSiteUrl(Astro.url.pathname);
 const home = siteUrl(localizedPath(lang));
 const catalog = siteUrl(localizedPath(lang, 'catalog'));
+const authorX = 'WuJu933084';
 ---
 <!doctype html>
 <html lang={htmlLang(lang)} id="top">
@@ -53,7 +54,10 @@ const catalog = siteUrl(localizedPath(lang, 'catalog'));
           <Icon name="mark" size={22} />
           <span>{t.site} <small lang={t.secondaryLang}>{t.siteSecondary}</small></span>
         </div>
-        <a class="back-to-top" href="#top">{t.top} <Icon name="up" size={16} /></a>
+        <div class="footer-links">
+          <a href={`https://x.com/${authorX}`}>{t.authorOnX} @{authorX} <Icon name="diagonal" size={14} /></a>
+          <a class="back-to-top" href="#top">{t.top} <Icon name="up" size={16} /></a>
+        </div>
       </div>
     </footer>
     <script is:inline>

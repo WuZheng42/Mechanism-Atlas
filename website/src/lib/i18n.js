@@ -40,7 +40,7 @@ export const copy = {
   zh: {
     site: '机械原理交互图鉴', siteSecondary: 'MECHANISM ATLAS', secondaryLang: 'en',
     home: '首页', catalog: '机构目录', navLabel: '主导航',
-    skip: '跳到正文', top: '回到顶部', language: '选择语言',
+    skip: '跳到正文', top: '回到顶部', language: '选择语言', authorOnX: '作者的 X',
     all: '全部', general: '通用机械', tracked: '履带专题', shortGeneral: '通用', shortTracked: '履带',
     filterGeneral: '通用机械', filterTracked: '履带专题',
     homeDescription: '用可操作的 3D 模型学习机械原理。探索通用机械与履带专题，观察运动如何从输入传到输出。',
@@ -70,7 +70,7 @@ export const copy = {
   en: {
     site: 'Mechanism Atlas', siteSecondary: '机械原理交互图鉴', secondaryLang: 'zh-CN',
     home: 'Home', catalog: 'Catalog', navLabel: 'Main navigation',
-    skip: 'Skip to content', top: 'Back to top', language: 'Choose language',
+    skip: 'Skip to content', top: 'Back to top', language: 'Choose language', authorOnX: 'Author on X',
     all: 'All', general: 'General mechanisms', tracked: 'Tracked mechanisms', shortGeneral: 'General', shortTracked: 'Tracked',
     filterGeneral: 'General', filterTracked: 'Tracked',
     homeDescription: 'An interactive atlas for learning mechanics. Explore general and tracked mechanisms with real-time 3D models.',

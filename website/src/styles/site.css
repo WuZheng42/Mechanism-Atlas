@@ -149,11 +149,18 @@ button { cursor: pointer; }
 .footer-inner {
   min-height: 105px;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 24px;
 }
-.footer-identity, .back-to-top {
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 20px;
+}
+.footer-identity, .footer-links a {
   display: inline-flex;
   align-items: center;
   gap: 9px;
@@ -166,8 +173,8 @@ button { cursor: pointer; }
   font: 500 9px/1.4 var(--mono);
   letter-spacing: .14em;
 }
-.back-to-top { white-space: nowrap; }
-.back-to-top:hover { color: var(--accent); }
+.footer-links a { min-height: 36px; white-space: nowrap; }
+.footer-links a:hover { color: var(--accent); }
 
 /* Home: exhibition image and editorial sections */
 .hero {
@@ -639,7 +646,7 @@ html[lang="en"] .catalog-order { font-family: var(--mono); }
   .hero-actions { margin-top: 22px; }
   .hero h1 { margin-bottom: 14px; }
   .figure-index { top: 13px; left: 13px; }
-  .footer-inner { min-height: 85px; }
+  .footer-inner { min-height: 85px; gap: 4px 16px; padding-block: 12px; }
   .recommendation-grid { grid-template-columns: minmax(0, 1fr); }
   .section-heading { align-items: flex-start; flex-direction: column; gap: 6px; margin-bottom: 17px; }
   .catalog-header { padding-block: 29px 19px; }
