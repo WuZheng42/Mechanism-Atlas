@@ -1,0 +1,25 @@
+{
+  "id": "17-four-bar-grashof-family",
+  "slug": "four-bar-grashof-family",
+  "title_zh": "平面四杆机构三形态：曲柄摇杆、双曲柄与双摇杆",
+  "title_en": "Planar Four-Bar Grashof Linkages (Crank-Rocker / Drag-Link / Double-Rocker)",
+  "category": "机械基础篇 · 基础连杆与运动转换",
+  "category_en": "Mechanical Fundamentals · Linkages & Motion",
+  "tags": [
+    "四杆机构",
+    "格拉晓夫定理",
+    "曲柄摇杆",
+    "双曲柄",
+    "双摇杆",
+    "急回特性"
+  ],
+  "summary": "高精度构建带含油青铜衬套、淬火销轴、DIN 471 卡簧与可调支座的平面四杆实验台，一键切换曲柄摇杆、双曲柄与双摇杆三种格拉晓夫形态并实时绘制 3D 连杆曲线。",
+  "core_function": "通过四杆长度比例与机架倒置实现连续旋转向急回摆动、变速回转与轨迹描摹的转换",
+  "key_standard": "Grashof Law / ISO 3547 / DIN 471",
+  "key_formula": "s + l ≤ p + q ; K = (180° + θ) / (180° − θ)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

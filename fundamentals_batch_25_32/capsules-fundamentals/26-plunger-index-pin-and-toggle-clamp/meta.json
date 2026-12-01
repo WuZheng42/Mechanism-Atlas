@@ -1,0 +1,24 @@
+{
+  "id": "26-plunger-index-pin-and-toggle-clamp",
+  "slug": "plunger-index-pin-and-toggle-clamp",
+  "title_zh": "球头波珠柱塞、快速分度销与肘节快速夹钳",
+  "title_en": "Ball Plunger, Indexing Plunger & Horizontal Toggle Clamp",
+  "category": "微调、限位与快锁小件",
+  "category_en": "Adjustment, Stops & Quick-Lock",
+  "tags": [
+    "GN 615波珠",
+    "GN 617分度销",
+    "Destaco肘节夹钳",
+    "过死点自锁",
+    "工装快夹"
+  ],
+  "summary": "同屏演示波珠螺丝嵌入V槽的咔哒档位感、快速分度销提拉锁止，以及肘节快速夹钳单手过死点增力自锁。",
+  "core_function": "弹性分度定位、刚性防误转插销锁止与单手高效过死点快夹",
+  "key_standard": "GN 615 / GN 617 / Destaco 201-U",
+  "key_formula": "F_detent = F_spring · tan(α/2) ; MA ∝ 1/tan(θ)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

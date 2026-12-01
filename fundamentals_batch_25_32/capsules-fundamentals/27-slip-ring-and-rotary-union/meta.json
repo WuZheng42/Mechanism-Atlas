@@ -1,0 +1,24 @@
+{
+  "id": "27-slip-ring-and-rotary-union",
+  "slug": "slip-ring-and-rotary-union",
+  "title_zh": "导电滑环与气动旋转接头（360° 无限旋转过线过气）",
+  "title_en": "Electrical Slip Ring & Pneumatic Rotary Union",
+  "category": "旋转过线与线束保护",
+  "category_en": "Rotary Feedthrough & Cable Routing",
+  "tags": [
+    "导电滑环",
+    "气动旋转接头",
+    "360°无限旋转",
+    "贵金属电刷",
+    "多通道O型圈"
+  ],
+  "summary": "透明剖切并排解剖 4 路镀金铜环导电滑环与 2 通道 O 型圈隔离气动旋转接头，彻底讲透 360° 不断线不断气原理。",
+  "core_function": "实现 360° 连续无限旋转工况下的电力/信号与压缩空气无缠绕传输",
+  "key_standard": "4-CH Au-Au Slip Ring / 2-CH 0.8MPa Union",
+  "key_formula": "ΔR < 10 mΩ ; ε_seal = 8% - 12%",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "25-rod-end-eccentric-and-hard-stop",
+  "slug": "rod-end-eccentric-and-hard-stop",
+  "title_zh": "鱼眼关节轴承、偏心消隙轴与机械硬限位组件",
+  "title_en": "Rod End Bearing, Eccentric Backlash Shaft & Mechanical Hard Stop",
+  "category": "微调、限位与快锁小件",
+  "category_en": "Adjustment, Stops & Quick-Lock",
+  "tags": [
+    "ISO 12240-4",
+    "鱼眼轴承",
+    "偏心消隙轴",
+    "机械硬限位",
+    "聚氨酯缓冲"
+  ],
+  "summary": "同屏动态展示鱼眼轴承三维偏摆防别卡、偏心轴微旋消除齿轮背隙，以及聚氨酯缓冲机械硬限位三大实战神器。",
+  "core_function": "自调心防别卡、微米级中心距消隙与物理安全硬限位",
+  "key_standard": "ISO 12240-4 / e=2.5mm / Shore 90A",
+  "key_formula": "Δa(θ) = e · (1 - cos θ)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

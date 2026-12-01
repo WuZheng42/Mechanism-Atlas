@@ -127,6 +127,22 @@ try {
   assert.equal(await renderedCount(), capsules.length);
   assert.equal(new URL(page.url()).search, '');
 
+  const fundamentals = capsules.filter(capsule => capsule.series === 'fundamentals').length;
+  if (fundamentals) {
+    await page.goto(address(''), { waitUntil: 'networkidle0' });
+    await clickAndNavigate('.collection-card.theme-fundamentals');
+    assert.equal(new URL(page.url()).searchParams.get('series'), 'fundamentals');
+    assert.equal(await renderedCount(), fundamentals);
+    assert.equal(await page.$eval('[data-series-filter="fundamentals"] .filter-count', el => el.textContent.trim()), String(fundamentals));
+    await page.select('[data-category-select]', '支承与旋转轴承');
+    assert.ok(await renderedCount() > 0 && await renderedCount() < fundamentals);
+    await clickAndNavigate('[data-language-link][lang="en"]');
+    assert.equal(new URL(page.url()).searchParams.get('series'), 'fundamentals');
+    assert.match(await page.$eval('[data-category-select]', el => el.selectedOptions[0].textContent), /Rotary bearings/);
+    await clickAndNavigate('[data-capsule]:not([hidden]) a');
+    assert.match(new URL(page.url()).pathname, /\/lab\/fundamentals\//);
+    await page.waitForSelector('canvas');
+  }
   await page.goto(pathToFileURL(path.join(dist, 'index.html')).href, { waitUntil: 'networkidle0' });
   assert.match(await text('main h1'), /看见机构/);
   assert.equal(await page.$eval('body', el => getComputedStyle(el).backgroundColor), 'rgb(247, 246, 242)');

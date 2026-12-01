@@ -1,0 +1,25 @@
+{
+  "id": "11-screw-fastener-and-anti-loosening",
+  "slug": "screw-fastener-and-anti-loosening",
+  "title_zh": "标准螺纹紧固件与五大工业防松机构全家福",
+  "title_en": "ISO Metric Fasteners & 5 Industrial Anti-Loosening Locks",
+  "category": "法兰、定位与紧固",
+  "category_en": "Flanges, Locating & Fastening",
+  "tags": [
+    "ISO 4017",
+    "DIN 127",
+    "DIN 985",
+    "Nord-Lock",
+    "开槽螺母",
+    "Junker振动"
+  ],
+  "summary": "超微距解剖真实公制螺纹牙型，并排动态对比弹垫、尼龙螺母、双螺母、Nord-Lock楔形垫圈与开口销五大防松机理。",
+  "core_function": "在横向振动冲击下维持螺栓轴向预紧力、杜绝螺纹自松脱落",
+  "key_standard": "ISO 4017 / DIN 127 / 985 / 935",
+  "key_formula": "α_wedge > β = arctan(P / (π · d_2))",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

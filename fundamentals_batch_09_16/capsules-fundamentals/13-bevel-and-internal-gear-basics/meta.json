@@ -1,0 +1,24 @@
+{
+  "id": "13-bevel-and-internal-gear-basics",
+  "slug": "bevel-and-internal-gear-basics",
+  "title_zh": "锥齿轮 90° 换向与内齿轮紧凑啮合基础",
+  "title_en": "90° Spiral Bevel Gears & Compact Internal Ring Gear",
+  "category": "基础动力传动",
+  "category_en": "Fundamental Power Transmission",
+  "tags": [
+    "ISO 23509",
+    "螺旋锥齿轮",
+    "90°换向",
+    "内齿圈",
+    "同向旋转"
+  ],
+  "summary": "同屏分两区展示共锥顶 90° 螺旋锥齿轮空间换向，以及中心距减半、同向旋转的内齿轮紧凑啮合原理。",
+  "core_function": "90° 相交轴动力换向与极致紧凑内啮合减速",
+  "key_standard": "ISO 23509 / ISO 53",
+  "key_formula": "tan(δ_1) = z_1 / z_2 ; a_int = m(z_2 - z_1)/2",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

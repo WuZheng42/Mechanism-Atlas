@@ -1,7 +1,7 @@
 # Mechanism-Atlas
 A bilingual 3D atlas for teaching mechanical principles, featuring interactive demonstrations, cutaway views, and downloadable models of general and tracked mechanisms
 
-机械原理交互图鉴包含通用机械和履带机构。网站首页与机构目录提供中英文切换、搜索和分类；目录卡片会直接打开对应的 3D 实验页。
+机械原理交互图鉴包含通用机械、履带专题和机械基础篇三个系列。网站首页与机构目录提供中英文切换、搜索和分类；目录卡片会直接打开对应的 3D 实验页。
 
 ## 本地浏览
 
@@ -17,7 +17,7 @@ npm run dev
 
 ## 更新机构
 
-在同级机构目录中新增或更新 `meta.json`、`index.html`、`model.glb` 和 `model.step`。网站构建时会自动生成目录；如需更新缩略图或运行浏览器验证，请参考[网站说明](website/README.md)。
+在同级机构目录（`mechanisms-*` 为通用机械，`capsules-tracked` / `tracked-*` 为履带专题，`fundamentals-*` / `fundamentals_*` 为机械基础篇）中新增或更新 `meta.json`、`index.html`、`model.glb` 和 `model.step`。网站构建时会自动生成目录；如需更新缩略图或运行浏览器验证，请参考[网站说明](website/README.md)。
 
 ## Cloudflare Pages
 

@@ -1,0 +1,25 @@
+{
+  "id": "01-deep-groove-ball-bearing",
+  "slug": "deep-groove-ball-bearing",
+  "title_zh": "深沟球轴承内部解剖与受力原理",
+  "title_en": "Deep Groove Ball Bearing (ISO 15 / SKF 6008)",
+  "category": "机械基础篇 · 支承与旋转轴承",
+  "category_en": "Mechanical Fundamentals · Rotary Bearings",
+  "tags": [
+    "深沟球轴承",
+    "6008",
+    "ISO 15",
+    "纯滚动",
+    "波浪保持架",
+    "2RS1密封"
+  ],
+  "summary": "以 ISO 15 标准 6008 深沟球轴承为原型，解剖圆弧滚道、12 颗镜面钢球、双半铆接波浪保持架与 2RS1/2Z 密封结构，演示纯滚动公转运动学与径向载荷分布。",
+  "core_function": "将滑动摩擦转化为纯滚动低摩支承，同时承受主径向载荷与一定双向轴向载荷",
+  "key_standard": "ISO 15 / SKF 6008",
+  "key_formula": "ω_c = (ω_i / 2) · (1 − D_w / d_m) ; L_10 = (C_r / P)^3",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

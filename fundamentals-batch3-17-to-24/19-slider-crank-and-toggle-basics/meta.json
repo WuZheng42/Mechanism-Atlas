@@ -1,0 +1,25 @@
+{
+  "id": "19-slider-crank-and-toggle-basics",
+  "slug": "slider-crank-and-toggle-basics",
+  "title_zh": "曲柄滑块与肘杆过死点增力基础原理",
+  "title_en": "Slider-Crank & Over-Center Toggle Force-Multiplier",
+  "category": "机械基础篇 · 基础连杆与运动转换",
+  "category_en": "Mechanical Fundamentals · Linkages & Motion",
+  "tags": [
+    "曲柄滑块",
+    "肘杆增力",
+    "过死点自锁",
+    "机械增力比",
+    "冲床",
+    "夹具"
+  ],
+  "summary": "同屏并排解剖经典曲柄滑块（旋转变直线往复）与肘杆过死点增力机构，在 HUD 实时绘制滑块速度曲线与肘杆逼近 180° 共线时的力学尖峰。",
+  "core_function": "展示旋转向直线往复转换及肘杆逼近 180° 共线时的巨额力学放大与过死点自锁",
+  "key_standard": "Slider-Crank / Over-Center Toggle",
+  "key_formula": "MA = F_out / F_in = 1 / (2·tan α) ; S = 2r",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

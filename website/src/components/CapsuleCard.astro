@@ -1,14 +1,14 @@
 ---
 import Icon from './Icon.astro';
 import { capsuleImage, createSiteUrl } from '../lib/catalog.js';
-import { categoryLabel, copy, experimentPath } from '../lib/i18n.js';
+import { categoryLabel, copy, experimentPath, shortSeriesLabel } from '../lib/i18n.js';
 
 const { capsule, lang, eager = false } = Astro.props;
 const t = copy[lang];
 const siteUrl = createSiteUrl(Astro.url.pathname);
 const { number, series, title, titleEn, tags, slug, topic, category, filterCategory } = capsule;
 const thumbnail = capsuleImage(capsule);
-const shortSeries = series === 'general' ? t.shortGeneral : t.shortTracked;
+const shortSeries = shortSeriesLabel(series, lang);
 const primaryTitle = lang === 'en' ? titleEn : title;
 const secondaryTitle = lang === 'en' ? title : titleEn;
 const label = categoryLabel(category, lang);

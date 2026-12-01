@@ -1,0 +1,24 @@
+{
+  "id": "31-fits-tolerances-and-dfm-essentials",
+  "slug": "fits-tolerances-and-dfm-essentials",
+  "title_zh": "间隙/过渡/过盈配合直觉与 CNC 车铣 DFM 避坑指南",
+  "title_en": "ISO 286 Fits (H7/g6/k6/s6) & CNC Machining DFM Essentials",
+  "category": "密封、公差与工艺DFM",
+  "category_en": "Seals, Tolerances & DFM",
+  "tags": [
+    "ISO 286",
+    "H7/g6/k6/s6",
+    "CNC内圆角",
+    "狗骨清角",
+    "DIN 509退刀槽"
+  ],
+  "summary": "同屏演示基孔制三类配合、CNC立铣刀内腔狗骨清角与阶梯轴DIN 509退刀槽防轴承架空三大经典工艺避坑。",
+  "core_function": "建立公差配合工程直觉并掌握降低制造成本与杜绝装配卡死的 CNC DFM 准则",
+  "key_standard": "ISO 286 H7/g6/k6/s6 / DIN 509",
+  "key_formula": "X_max = ES - ei ; Y_max = EI - es",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "21-flexible-couplings-family",
+  "slug": "flexible-couplings-family",
+  "title_zh": "五大工业联轴器纠偏原理：梅花、膜片、波纹管与十字滑块",
+  "title_en": "Flexible Couplings Quartet (Jaw, Double-Disc, Bellows & Oldham)",
+  "category": "机械基础篇 · 联轴器、制动与储能",
+  "category_en": "Mechanical Fundamentals · Couplings & Brakes",
+  "tags": [
+    "联轴器",
+    "梅花联轴器",
+    "双膜片",
+    "波纹管",
+    "十字滑块",
+    "纠偏"
+  ],
+  "summary": "同屏精细建模配齐真实 ISO 4762 M4 夹紧螺钉的梅花、双膜片、薄壁波纹管与十字滑块四大联轴器，支持同轴、径向偏心与角向偏斜纠偏工况实时切换。",
+  "core_function": "在刚性传递扭矩的同时，通过弹性变形或正交滑移吸收径向偏心、角向偏斜与轴向窜动",
+  "key_standard": "Jaw / Disc / Bellows / Oldham (Ø14)",
+  "key_formula": "Δe = L_s · tan θ ; T_rated ≥ K_a · T_max",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

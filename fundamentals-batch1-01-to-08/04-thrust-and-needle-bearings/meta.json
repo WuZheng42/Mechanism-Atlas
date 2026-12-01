@@ -1,0 +1,25 @@
+{
+  "id": "04-thrust-and-needle-bearings",
+  "slug": "thrust-and-needle-bearings",
+  "title_zh": "推力球轴承、滚针轴承与含油青铜轴套对比",
+  "title_en": "Thrust Ball, Drawn-Cup Needle & Oil-Impregnated Bronze Bushing",
+  "category": "机械基础篇 · 支承与旋转轴承",
+  "category_en": "Mechanical Fundamentals · Rotary Bearings",
+  "tags": [
+    "推力球轴承",
+    "51108",
+    "滚针轴承",
+    "HK4020",
+    "含油青铜轴套",
+    "PV值"
+  ],
+  "summary": "在统一 Ø40 mm 轴径基准上同屏剖切对比 SKF 51108 推力球轴承、INA HK4020 冲压薄壁滚针轴承与含油青铜法兰轴套，直观对比径向壁厚、受力方向与适用转速。",
+  "core_function": "对比纯轴向顶压、极限薄壁径向重载与低速自润滑摆动三大特种支承方案",
+  "key_standard": "ISO 104 / ISO 3245 / ISO 3547",
+  "key_formula": "P·v = (F / (d·L)) · (πdn / 60000) ≤ [PV]_max",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

@@ -25,12 +25,31 @@ const categories = {
   '轮带啮合与履带本体': 'Track engagement & construction',
   '间歇分度与精密传动': 'Indexing & precision drives',
   '高速往复与平面龙门': 'Reciprocating drives & planar gantries',
+  '机械基础篇': 'Mechanical fundamentals',
+  '支承与旋转轴承': 'Rotary bearings',
+  '直线导向副': 'Linear guides',
+  '轴系定位与联接': 'Shaft retention & connections',
+  '法兰、定位与紧固': 'Flanges, locating & fastening',
+  '基础动力传动': 'Basic power transmission',
+  '综合基础装配标杆': 'Capstone assembly',
+  '基础连杆与运动转换': 'Linkages & motion conversion',
+  '联轴器、制动与储能': 'Couplings, brakes & energy storage',
+  '微调、限位与快锁小件': 'Adjusters, stops & quick-locks',
+  '旋转过线与线束保护': 'Rotary feedthroughs & cable routing',
+  '气动执行与控制基础': 'Pneumatic actuation & control',
+  '密封、公差与工艺DFM': 'Seals, tolerances & DFM',
+  '平衡、防护与辅助基础': 'Balancing, protection & auxiliaries',
   '其他': 'Other',
 };
 
 export const categoryLabel = (value, lang) => lang === 'en'
   ? value.split(' / ').map(part => categories[part] ?? part).join(' / ')
   : value;
+
+const shortSeriesKey = {
+  general: 'shortGeneral', tracked: 'shortTracked', fundamentals: 'shortFundamentals',
+};
+export const shortSeriesLabel = (series, lang) => copy[lang][shortSeriesKey[series]] ?? series;
 
 export const htmlLang = lang => lang === 'en' ? 'en' : 'zh-CN';
 export const localizedPath = (lang, page = 'home') => `${lang === 'en' ? '/en' : ''}${page === 'catalog' ? '/catalog/' : '/'}`;
@@ -41,9 +60,10 @@ export const copy = {
     site: '机械原理交互图鉴', siteSecondary: 'MECHANISM ATLAS', secondaryLang: 'en',
     home: '首页', catalog: '机构目录', navLabel: '主导航',
     skip: '跳到正文', top: '回到顶部', language: '选择语言', authorOnX: '作者的 X',
-    all: '全部', general: '通用机械', tracked: '履带专题', shortGeneral: '通用', shortTracked: '履带',
-    filterGeneral: '通用机械', filterTracked: '履带专题',
-    homeDescription: '用可操作的 3D 模型学习机械原理。探索通用机械与履带专题，观察运动如何从输入传到输出。',
+    all: '全部', general: '通用机械', tracked: '履带专题', fundamentals: '机械基础篇',
+    shortGeneral: '通用', shortTracked: '履带', shortFundamentals: '基础',
+    filterGeneral: '通用机械', filterTracked: '履带专题', filterFundamentals: '机械基础篇',
+    homeDescription: '用可操作的 3D 模型学习机械原理。探索机械基础篇、通用机械与履带专题，观察运动如何从输入传到输出。',
     headline: ['看见机构', '是怎么动的'],
     heroDescription: '旋转模型、拖动相位、打开剖切，观察运动如何从输入传到输出。',
     browse: '浏览机构', openTracked: '查看履带专题', mechanismUnit: '个交互机构', seriesUnit: '个教学专题',
@@ -51,6 +71,7 @@ export const copy = {
     explore: '按专题探索', exploreHint: '从一个零件的运动，读懂整套机构。',
     generalDescription: '从夹爪、减速器到并联机构，观察运动如何传递与变换。',
     trackedDescription: '从基础轮系到悬架与越障底盘，观察履带如何驱动、张紧和贴地。',
+    fundamentalsDescription: '从轴承、导轨、紧固件到齿轮、密封与公差，打好机械设计的基本功。',
     collectionCount: '个机构', startHere: '从这三个开始', seeAll: '查看全部机构',
     suggestions: [
       ['平行四连杆夹爪', '拖动相位，观察两侧夹指开合时为什么始终保持平行。'],
@@ -71,9 +92,10 @@ export const copy = {
     site: 'Mechanism Atlas', siteSecondary: '机械原理交互图鉴', secondaryLang: 'zh-CN',
     home: 'Home', catalog: 'Catalog', navLabel: 'Main navigation',
     skip: 'Skip to content', top: 'Back to top', language: 'Choose language', authorOnX: 'Author on X',
-    all: 'All', general: 'General mechanisms', tracked: 'Tracked mechanisms', shortGeneral: 'General', shortTracked: 'Tracked',
-    filterGeneral: 'General', filterTracked: 'Tracked',
-    homeDescription: 'An interactive atlas for learning mechanics. Explore general and tracked mechanisms with real-time 3D models.',
+    all: 'All', general: 'General mechanisms', tracked: 'Tracked mechanisms', fundamentals: 'Mechanical fundamentals',
+    shortGeneral: 'General', shortTracked: 'Tracked', shortFundamentals: 'Basics',
+    filterGeneral: 'General', filterTracked: 'Tracked', filterFundamentals: 'Fundamentals',
+    homeDescription: 'An interactive atlas for learning mechanics. Explore mechanical fundamentals, general and tracked mechanisms with real-time 3D models.',
     headline: ['Mechanisms', 'in motion'],
     heroDescription: 'Rotate a model, move through its cycle, and look inside to see how motion travels from input to output.',
     browse: 'Browse mechanisms', openTracked: 'Explore tracked mechanisms', mechanismUnit: 'interactive mechanisms', seriesUnit: 'collections',
@@ -81,6 +103,7 @@ export const copy = {
     explore: 'Explore the collections', exploreHint: 'Start with how a single part moves. See what the whole mechanism does.',
     generalDescription: 'Trace how grippers, gear reducers, and parallel mechanisms transmit or transform motion.',
     trackedDescription: 'See how tracks are driven, tensioned, and kept in contact with the ground.',
+    fundamentalsDescription: 'Build the basics: bearings, guides, fasteners, gears, seals, and tolerances.',
     collectionCount: 'mechanisms', startHere: 'Three places to start', seeAll: 'View all mechanisms',
     suggestions: [
       ['Parallelogram gripper', 'Move through the cycle and see why the jaws stay parallel as they open and close.'],

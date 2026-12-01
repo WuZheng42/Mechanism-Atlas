@@ -105,7 +105,7 @@ html[data-atlas-mobile-lab][data-atlas-mobile-drawer-open] :is([data-atlas-mobil
   display: none !important;
 }
 
-html[data-atlas-mobile-lab] :is(#header-card, #top-left-card, #top-badge, #top-header, .identity-card, .identity-badge)[data-atlas-mobile-identity] {
+html[data-atlas-mobile-lab] :is(#header-card, #top-left-card, #top-badge, #top-header, .top-bar, .identity-card, .identity-badge)[data-atlas-mobile-identity] {
   top: calc(var(--atlas-bar-end, 100px) + 7px);
   left: var(--atlas-mobile-edge);
   right: var(--atlas-mobile-edge);
@@ -117,8 +117,12 @@ html[data-atlas-mobile-lab] :is(#header-card, #top-left-card, #top-badge, #top-h
 }
 
 /* The current-language title already appears in the mobile bar. */
-html[data-atlas-mobile-lab] [data-atlas-mobile-identity] :is(h1, .title-zh, .title-en, .subtitle-en, .en) {
+html[data-atlas-mobile-lab] [data-atlas-mobile-identity] :is(h1, .title-zh, .title-en, .subtitle-en, .en, .en-sub, .top-title, .top-sub) {
   display: none !important;
+}
+
+html[data-atlas-mobile-lab][data-atlas-mobile-expanded]:not([data-atlas-mobile-drawer-open]) #hud-card[data-atlas-mobile-hud] {
+  display: flex;
 }
 
 html[data-atlas-mobile-lab] :is(#bottom-left-wrap, #hud-panel, #hud-card, .left-stack, .hud-stack)[data-atlas-mobile-hud] {

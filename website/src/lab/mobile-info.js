@@ -7,13 +7,13 @@ export function installMobileLabInfo(title) {
 
     const root = document.documentElement;
     const media = matchMedia('(max-width: 640px), (max-width: 900px) and (max-height: 500px) and (pointer: coarse)');
-    const identity = document.querySelector('[data-teaching-identity], #header-card, #top-left-card, #top-badge, #top-header');
+    const identity = document.querySelector('[data-teaching-identity], #header-card, #top-left-card, #top-badge, #top-header, header.top-bar');
     const hud = document.querySelector('[data-teaching-hud], #bottom-left-wrap, #hud-panel, #hud-card');
     const dock = document.querySelector('.teaching-dock, #dock, #control-dock');
     const actions = document.querySelector('.teaching-actions, #top-actions');
     const drawer = document.querySelector('[data-teaching-drawer], #knowledge-drawer, #drawer');
     const drawerToggle = document.querySelector('#btn-drawer, #drawer-toggle');
-    const drawerClose = drawer?.querySelector('#btn-close-drawer, #drawer-close');
+    const drawerClose = drawer?.querySelector('#btn-close-drawer, #drawer-close, #drawer-close-btn');
     if (!identity || !hud || !dock || !actions || !drawer || !drawerToggle) return;
 
     const bar = document.createElement('div');

@@ -1,0 +1,25 @@
+{
+  "id": "22-electromagnetic-failsafe-brake",
+  "slug": "electromagnetic-failsafe-brake",
+  "title_zh": "机器人关节失电电磁抱闸制动器",
+  "title_en": "Electromagnetic Power-Off Failsafe Brake (24V DC Holding Brake)",
+  "category": "机械基础篇 · 联轴器、制动与储能",
+  "category_en": "Mechanical Fundamentals · Couplings & Brakes",
+  "tags": [
+    "电磁抱闸",
+    "失电制动",
+    "Fail-Safe",
+    "机器人关节",
+    "衔铁气隙",
+    "螺旋弹簧"
+  ],
+  "summary": "90° 剖切解剖机器人防坠核心——24V 失电电磁抱闸制动器（含铜漆包线励磁线圈、6 根真实螺旋压簧、可微移衔铁板、双面摩擦盘与 3 颗 ISO 4762 M5 螺栓），一键切换通电释放与突发断电刹停。",
+  "core_function": "通过机械弹簧默认双面夹紧实现断电瞬间故障安全刹停，通电励磁吸开衔铁释放转动",
+  "key_standard": "24V DC Fail-Safe Brake / ISO 4762 M5",
+  "key_formula": "T_brake = 2 · μ · F_sp · R_eff ; F_mag > F_sp",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

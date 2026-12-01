@@ -1,0 +1,24 @@
+{
+  "id": "32-flywheel-counterweight-and-bellows",
+  "slug": "flywheel-counterweight-and-bellows",
+  "title_zh": "飞轮储能稳速、重力配重平衡与风琴防尘护罩",
+  "title_en": "Heavy Rim Flywheel, Gravity Counterweight & Accordion Bellows",
+  "category": "平衡、防护与辅助基础",
+  "category_en": "Balance, Protection & Auxiliaries",
+  "tags": [
+    "飞轮储能",
+    "转动惯量",
+    "重力配重",
+    "风琴防尘罩",
+    "压缩死区"
+  ],
+  "summary": "同屏演示外缘质量集中型重型飞轮稳速、机械臂后端重力配重削减静力矩，以及随滑台流畅折叠伸缩的风琴防尘罩。",
+  "core_function": "旋转惯量储能稳速、静重力矩杠杆平衡与精密丝杠导轨防尘防护",
+  "key_standard": "I∝mR² / Gravity Balance / 1:7 Bellows",
+  "key_formula": "E_k = ½ I ω² ; T_joint = (m_1 L_1 - m_2 L_2) g cos θ",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "09-flange-spigot-and-iso-interface",
+  "slug": "flange-spigot-and-iso-interface",
+  "title_zh": "精密止口法兰与 ISO 9409 机器人末端接口",
+  "title_en": "Spigot Flange & ISO 9409-1-50-4-M6 Robot Interface",
+  "category": "法兰、定位与紧固",
+  "category_en": "Flanges, Locating & Fastening",
+  "tags": [
+    "ISO 9409",
+    "止口定心",
+    "H7/g6",
+    "ISO 4762",
+    "防旋定位销"
+  ],
+  "summary": "解析工业机器人标准末端法兰的“止口定心 + 单销防旋 + 螺钉压紧”黄金分工与微距紧固件配合。",
+  "core_function": "高精度同心对接、角向防旋定位与端面摩擦传扭",
+  "key_standard": "ISO 9409-1-50-4-M6",
+  "key_formula": "T_max = (μ · z · F_0 · R_f) / K_s",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

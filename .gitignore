@@ -4,6 +4,7 @@
 mechanism_prompt_template.md
 research_spec.md
 cad_build.py
+/fundamentals*/shared/
 __pycache__/
 
 # Local configuration and credentials.

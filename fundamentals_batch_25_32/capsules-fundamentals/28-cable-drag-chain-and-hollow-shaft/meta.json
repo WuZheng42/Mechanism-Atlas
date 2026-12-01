@@ -1,0 +1,24 @@
+{
+  "id": "28-cable-drag-chain-and-hollow-shaft",
+  "slug": "cable-drag-chain-and-hollow-shaft",
+  "title_zh": "工业坦克拖链最小弯曲半径与机器人中空走线结构",
+  "title_en": "Articulated Cable Drag Chain & Hollow-Shaft Routing",
+  "category": "旋转过线与线束保护",
+  "category_en": "Rotary Feedthrough & Cable Routing",
+  "tags": [
+    "坦克拖链",
+    "最小弯曲半径",
+    "填充率40%",
+    "中空走线",
+    "高柔电缆"
+  ],
+  "summary": "同屏展示铰接尼龙坦克拖链严守最小弯曲半径保护内部柔缆，以及机器人中空轴隐藏走线的内部剖视对比。",
+  "core_function": "保障往复与旋转运动中动力线、信号线与气管的百万次无折断寿命",
+  "key_standard": "R_min ≥ 7.5·D / Fill ≤ 40% / Hollow Bore",
+  "key_formula": "R_min ≥ 7.5 · D_max ; η_fill ≤ 40%",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

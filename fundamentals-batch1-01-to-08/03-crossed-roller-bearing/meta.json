@@ -1,0 +1,25 @@
+{
+  "id": "03-crossed-roller-bearing",
+  "slug": "crossed-roller-bearing",
+  "title_zh": "交叉滚子轴承与机器人关节抗倾覆结构",
+  "title_en": "Crossed Roller Bearing (THK RU85 Integrated Series)",
+  "category": "机械基础篇 · 支承与旋转轴承",
+  "category_en": "Mechanical Fundamentals · Rotary Bearings",
+  "tags": [
+    "交叉滚子轴承",
+    "THK RU85",
+    "90°V型滚道",
+    "抗倾覆力矩",
+    "机器人关节",
+    "线接触"
+  ],
+  "summary": "高精度建模 THK RU85 一体式带孔交叉滚子轴承，包含 90° V 型滚道、20 颗交替 ±45° 正交圆柱滚子、20 块尼龙隔离块与 14 颗真实 ISO 4762 M5×14 内六角安装螺钉。",
+  "core_function": "单颗超薄壁轴承以 90° 正交线接触同时承受径向力、双向轴向力与高倾覆力矩",
+  "key_standard": "THK RU85 / ISO 4762 M5",
+  "key_formula": "P_eq = X·(F_r + 2M/d_p) + Y·F_a ; L_10 = (C/P_eq)^(10/3)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

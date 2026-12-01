@@ -1,0 +1,24 @@
+{
+  "id": "10-one-plane-two-pins-location",
+  "slug": "one-plane-two-pins-location",
+  "title_zh": "一面两销精密定位与菱形削边销防过定位",
+  "title_en": "One-Plane Two-Pin & Diamond Pin Locating System",
+  "category": "法兰、定位与紧固",
+  "category_en": "Flanges, Locating & Fastening",
+  "tags": [
+    "一面两销",
+    "3-2-1定位",
+    "菱形销",
+    "防过定位",
+    "ISO 8734"
+  ],
+  "summary": "可视化对比双圆柱销过定位卡死与圆柱销+菱形销释放冗余自由度的经典 3-2-1 精密定位原理。",
+  "core_function": "微米级重复定位同时消除两孔距加工误差引起的过定位卡死",
+  "key_standard": "ISO 8734 / 3-2-1 Locating",
+  "key_formula": "Δθ_max = (δ_1 + δ_2) / (2 · L)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

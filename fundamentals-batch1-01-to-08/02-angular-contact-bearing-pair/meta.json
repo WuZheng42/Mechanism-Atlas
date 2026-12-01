@@ -1,0 +1,25 @@
+{
+  "id": "02-angular-contact-bearing-pair",
+  "slug": "angular-contact-bearing-pair",
+  "title_zh": "角接触球轴承背靠背与面对面成对预紧",
+  "title_en": "Angular Contact Bearing DB/DF Pair (SKF 7208 BEP)",
+  "category": "机械基础篇 · 支承与旋转轴承",
+  "category_en": "Mechanical Fundamentals · Rotary Bearings",
+  "tags": [
+    "角接触球轴承",
+    "7208",
+    "DB背靠背",
+    "DF面对面",
+    "KM锁紧螺母",
+    "轴向预紧"
+  ],
+  "summary": "高精度建模成对 7208 BEP（40°接触角）角接触球轴承、阶梯主轴、KM8 锁紧圆螺母、MB8 止动垫圈及带 ISO 4762 M6 沉头螺钉的外圈压盖，一键切换 DB 背靠背与 DF 面对面构型。",
+  "core_function": "通过成对预紧消除轴向游隙，同时承受径向力、双向轴向推力与高倾覆力矩",
+  "key_standard": "ISO 15 / SKF 7208 + KM8",
+  "key_formula": "a_0 = (d_m / 2) · tan α ; L_DB = B + 2a_0",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

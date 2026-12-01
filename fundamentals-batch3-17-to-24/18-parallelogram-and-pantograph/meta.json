@@ -1,0 +1,25 @@
+{
+  "id": "18-parallelogram-and-pantograph",
+  "slug": "parallelogram-and-pantograph",
+  "title_zh": "平行四边形保姿连杆与缩放仪等比放大机构",
+  "title_en": "Parallelogram Constant-Orientation & 2.5× Pantograph Linkage",
+  "category": "机械基础篇 · 基础连杆与运动转换",
+  "category_en": "Mechanical Fundamentals · Linkages & Motion",
+  "tags": [
+    "平行四边形连杆",
+    "保姿平动",
+    "共线死点",
+    "缩放仪",
+    "相似三角形",
+    "Pantograph"
+  ],
+  "summary": "同屏分两区实时演示平行四边形连杆如何确保工作台严格 0° 水平保姿（含共线死点反平行翻折警示）以及缩放仪如何以相似三角形将输入轨迹精确等比放大 2.5 倍。",
+  "core_function": "通过平行四边形实现零倾角纯平动保姿，通过缩放仪实现纯机械高精度等比轨迹缩放",
+  "key_standard": "Parallelogram / Pantograph (2.5×)",
+  "key_formula": "θ_table ≡ 0° ; k = OQ / OP = OA / OB = 2.50",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

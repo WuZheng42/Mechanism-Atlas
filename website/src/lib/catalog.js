@@ -5,6 +5,7 @@ export const { capsules, featuredImages } = catalog;
 export const seriesCounts = {
   general: capsules.filter(capsule => capsule.series === 'general').length,
   tracked: capsules.filter(capsule => capsule.series === 'tracked').length,
+  fundamentals: capsules.filter(capsule => capsule.series === 'fundamentals').length,
 };
 
 export const countLabel = count => String(count).padStart(2, '0');

@@ -1,0 +1,25 @@
+{
+  "id": "08-key-spline-and-keyless-bushing",
+  "slug": "key-spline-and-keyless-bushing",
+  "title_zh": "轴毂传扭三剑客：平键、渐开线花键与胀紧套",
+  "title_en": "Parallel Key (DIN 6885), Involute Spline (DIN 5480) & Keyless Locking",
+  "category": "机械基础篇 · 轴系定位与联接",
+  "category_en": "Mechanical Fundamentals · Shaft Retention",
+  "tags": [
+    "DIN 6885平键",
+    "渐开线花键",
+    "免键胀紧套",
+    "零背隙",
+    "轴毂联接",
+    "ISO 4762"
+  ],
+  "summary": "在统一 Ø30 mm 轴径基准上同屏剖切对比 DIN 6885 Form A 圆头平键、DIN 5480 12 齿滑动渐开线花键副与 6 螺钉双锥环免键胀紧套，直观展示形锁合与零背隙力锁合的本质差异。",
+  "core_function": "对比平键、渐开线花键与免键胀紧套三大周向传扭联接的承载力、背隙与疲劳强度",
+  "key_standard": "DIN 6885 / DIN 5480 / RfN 7012",
+  "key_formula": "σ_p = 2T / (d·(h−t_1)·L_eff) ; T_lock = μ·p·π·d^2·L / 2",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

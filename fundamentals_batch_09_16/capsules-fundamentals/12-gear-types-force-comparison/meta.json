@@ -1,0 +1,24 @@
+{
+  "id": "12-gear-types-force-comparison",
+  "slug": "gear-types-force-comparison",
+  "title_zh": "直齿、斜齿与人字齿轮啮合受力对比总成",
+  "title_en": "Spur, Helical & Herringbone Gears Force Comparison",
+  "category": "基础动力传动",
+  "category_en": "Fundamental Power Transmission",
+  "tags": [
+    "ISO 53",
+    "渐开线齿轮",
+    "斜齿轮轴向力",
+    "人字齿",
+    "啮合受力"
+  ],
+  "summary": "同屏同步运转三对精确渐开线齿轮，实时叠加圆周力 Ft、径向力 Fr 与轴向推力 Fa 三维矢量直观对比。",
+  "core_function": "平行轴定传动比动力传递与螺旋角-轴向力权衡对比",
+  "key_standard": "ISO 53 / DIN 867 (m=2.0)",
+  "key_formula": "F_a = F_t · tan(β)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

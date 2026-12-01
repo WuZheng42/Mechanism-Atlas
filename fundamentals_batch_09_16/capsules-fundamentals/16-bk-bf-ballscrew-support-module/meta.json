@@ -1,0 +1,25 @@
+{
+  "id": "16-bk-bf-ballscrew-support-module",
+  "slug": "bk-bf-ballscrew-support-module",
+  "title_zh": "工业标准单轴直线模组完整装配（前 15 讲大综合）",
+  "title_en": "Complete Single-Axis Linear Stage (Motor + BK/BF + Ballscrew + Rails)",
+  "category": "综合基础装配标杆",
+  "category_en": "Capstone Assembly Benchmark",
+  "tags": [
+    "直线模组",
+    "BK12/BF12",
+    "SFU1605",
+    "HGH15导轨",
+    "膜片联轴器",
+    "止口法兰"
+  ],
+  "summary": "将伺服电机、止口法兰、膜片联轴器、BK固定端、SFU1605丝杠、双HGH15导轨与BF游动端拼成工业标准模组，串通前15讲！",
+  "core_function": "高速高刚度微米级单轴伺服直线往复精密定位",
+  "key_standard": "MISUMI BK12/BF12 + SFU1605 + HGH15",
+  "key_formula": "v = n · P_h / 60 ; ΔL = α · L · ΔT",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

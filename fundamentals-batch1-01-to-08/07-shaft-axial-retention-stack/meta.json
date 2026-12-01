@@ -1,0 +1,25 @@
+{
+  "id": "07-shaft-axial-retention-stack",
+  "slug": "shaft-axial-retention-stack",
+  "title_zh": "经典阶梯轴系完整固定解剖（轴肩+卡簧+锁紧螺母）",
+  "title_en": "Stepped Shaft Axial Retention (Fixed/Floating + Circlips + KM6)",
+  "category": "机械基础篇 · 轴系定位与联接",
+  "category_en": "Mechanical Fundamentals · Shaft Retention",
+  "tags": [
+    "阶梯轴",
+    "退刀槽",
+    "DIN 471",
+    "DIN 472",
+    "KM锁紧螺母",
+    "一端固定一端游动"
+  ],
+  "summary": "在一根经典 Ø30 阶梯传动轴上完整集成轴肩与砂轮退刀槽、KM6/MB6 锁紧圆螺母、DIN 472 孔用卡簧、DIN 471 轴用卡簧与精密隔套，动态演示一端固定、一端热胀游动的工程铁律。",
+  "core_function": "完整示范轴系全部轴向定位标准件与一端固定、一端热膨胀游动的防卡死架构",
+  "key_standard": "DIN 471 / DIN 472 / DIN 981 KM6",
+  "key_formula": "ΔL = α · L · ΔT (α_steel ≈ 11.5 × 10^-6 K^-1)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

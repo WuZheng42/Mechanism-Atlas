@@ -2,7 +2,7 @@
 import SiteLayout from '../layouts/SiteLayout.astro';
 import Icon from '../components/Icon.astro';
 import { capsuleImage, capsules, countLabel, createSiteUrl, findCapsule, seriesCounts } from '../lib/catalog.js';
-import { copy, experimentPath, localizedPath } from '../lib/i18n.js';
+import { copy, experimentPath, localizedPath, shortSeriesLabel } from '../lib/i18n.js';
 
 const { lang } = Astro.props;
 const t = copy[lang];
@@ -29,7 +29,15 @@ const collections = [
     description: t.trackedDescription,
     image: capsuleImage(findCapsule('tracked', 'horstmann-horizontal-spring-bogie'), 'bogie'),
   },
-];
+  {
+    series: 'fundamentals',
+    number: '03',
+    name: t.fundamentals,
+    english: 'MECHANICAL FUNDAMENTALS',
+    description: t.fundamentalsDescription,
+    image: capsuleImage(findCapsule('fundamentals', 'deep-groove-ball-bearing')),
+  },
+].filter(item => seriesCounts[item.series]);
 const suggestions = [
   {
     capsule: findCapsule('general', 'parallelogram-gripper'),
@@ -116,7 +124,7 @@ const suggestions = [
           return <a class="recommendation-card" href={siteUrl(experimentPath(capsule, lang))}>
             <div class="recommendation-image">
               {image && <img src={siteUrl(image)} alt="" width="1200" height="750" loading="lazy" decoding="async" />}
-              <span class="recommendation-number">{capsule.series === 'general' ? t.shortGeneral : t.shortTracked} · {capsule.number}</span>
+              <span class="recommendation-number">{shortSeriesLabel(capsule.series, lang)} · {capsule.number}</span>
             </div>
             <div class="recommendation-copy">
               <div><h3>{title}</h3><p>{task}</p></div>

@@ -1,0 +1,25 @@
+{
+  "id": "20-cam-follower-and-ratchet-pawl",
+  "slug": "cam-follower-and-ratchet-pawl",
+  "title_zh": "盘形凸轮从动件与棘轮棘爪单向止逆机构",
+  "title_en": "Plate Cam-Follower & 16-Tooth Ratchet-Pawl Mechanism",
+  "category": "机械基础篇 · 基础连杆与运动转换",
+  "category_en": "Mechanical Fundamentals · Linkages & Motion",
+  "tags": [
+    "盘形凸轮",
+    "滚子从动件",
+    "升程曲线",
+    "棘轮棘爪",
+    "单向止逆",
+    "螺旋弹簧"
+  ],
+  "summary": "同屏演示四段式桃形盘形凸轮+滚子从动件+真实螺旋复位弹簧（HUD 实时绘制升程曲线），以及 16 齿锯齿棘轮与弹簧止动棘爪的正转步进与反转机械锁死。",
+  "core_function": "通过凸轮廓线精确实现带休止段的往复规律，通过棘轮棘爪实现纯机械单向止逆",
+  "key_standard": "Harmonic Cam / 16T Ratchet-Pawl",
+  "key_formula": "s(φ) = (h/2)·(1 − cos(πφ/Φ)) ; α_max ≤ 30°",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

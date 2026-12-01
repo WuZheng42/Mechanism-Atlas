@@ -1,0 +1,24 @@
+{
+  "id": "14-acme-vs-ball-leadscrew",
+  "slug": "acme-vs-ball-leadscrew",
+  "title_zh": "梯形滑动丝杠自锁与滚珠丝杠高效对比",
+  "title_en": "Trapezoidal Leadscrew (Tr16×4) vs Ball Screw (SFU1605)",
+  "category": "基础动力传动",
+  "category_en": "Fundamental Power Transmission",
+  "tags": [
+    "DIN 103",
+    "梯形丝杠自锁",
+    "ISO 3408",
+    "SFU1605",
+    "滚珠丝杠"
+  ],
+  "summary": "并排微距对比 30° 梯形丝杠与循环滚珠丝杠，一键切换电机正向驱动与断电重物反推工况揭示自锁本质。",
+  "core_function": "旋转转直线精密进给，直观对比滑动自锁与滚动高效率差异",
+  "key_standard": "DIN 103 Tr16×4 / ISO 3408 SFU1605",
+  "key_formula": "λ < ρ' (自锁) ; η = tan(λ) / tan(λ + ρ')",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

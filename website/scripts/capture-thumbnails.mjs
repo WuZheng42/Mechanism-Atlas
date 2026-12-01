@@ -6,6 +6,7 @@ import { readCapsules, websiteRoot } from './content.mjs';
 
 const force = process.argv.includes('--force');
 const selection = process.argv.slice(2).filter(arg => !arg.startsWith('--'));
+const threeCdn = /^https:\/\/cdn\.jsdelivr\.net\/npm\/three@[\d.]+\//;
 const exists = file => access(file).then(() => true, () => false);
 const assets = readCapsules().filter(capsule => !selection.length ||
   selection.some(name => capsule.id.includes(name)));
@@ -41,11 +42,13 @@ async function capture(capsule) {
     page.on('pageerror', error => pageErrors.push(error.message));
     await page.setRequestInterception(true);
     page.on('request', request => {
-      if (/^https?:/i.test(request.url())) request.abort();
+      // Fundamentals capsules load three.js from its pinned CDN build; block
+      // every other network request so captures stay deterministic.
+      if (/^https?:/i.test(request.url()) && !threeCdn.test(request.url())) request.abort();
       else request.continue();
     });
     const html = await readFile(capsule.assetPaths.html, 'utf8');
-    const flags = [...new Set(html.match(/__(?:MODEL|MECHANISM|APP)_READY__/g) ?? [])];
+    const flags = [...new Set(html.match(/__(?:MODEL|MECHANISM|APP)_READY__|__CAPSULE_READY\b/g) ?? [])];
     await page.goto(`${pathToFileURL(capsule.assetPaths.html).href}?lang=zh`, { waitUntil: 'load' });
     await page.waitForFunction(
       ready => (!ready.length || ready.some(flag => window[flag])) &&

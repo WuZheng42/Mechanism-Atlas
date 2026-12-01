@@ -13,6 +13,9 @@ const samples = [
   ['tracked/11-horstmann-horizontal-spring-bogie', 390, 844],
   ['tracked/19-articulated-dual-unit-track', 390, 844],
   ['tracked/24-dual-path-planetary-track-steering', 844, 390],
+  ['fundamentals/01-deep-groove-ball-bearing', 390, 844],
+  ['fundamentals/12-gear-types-force-comparison', 390, 844],
+  ['fundamentals/23-spring-family-and-belleville', 320, 720],
 ];
 const capsules = new Set(readCapsules().map(capsule => capsule.id));
 const toggle = '#atlas-mobile-info-toggle';

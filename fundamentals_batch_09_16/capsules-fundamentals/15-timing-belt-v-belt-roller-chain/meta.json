@@ -1,0 +1,24 @@
+{
+  "id": "15-timing-belt-v-belt-roller-chain",
+  "slug": "timing-belt-v-belt-roller-chain",
+  "title_zh": "同步带、V 带与滚子链条挠性传动三强对比",
+  "title_en": "HTD Timing Belt, 38° V-Belt & 08B Roller Chain Comparison",
+  "category": "基础动力传动",
+  "category_en": "Fundamental Power Transmission",
+  "tags": [
+    "HTD 5M",
+    "ISO 4184 V带",
+    "ISO 606 滚子链",
+    "张紧轮",
+    "楔角增摩"
+  ],
+  "summary": "同屏三路演示圆弧齿同步带、38°楔形V带与工业滚子链的微距结构、啮合/摩擦机理与过载保护差异。",
+  "core_function": "远距两轴挠性动力传递与同步/过载保护/重载选型对比",
+  "key_standard": "ISO 13050 / ISO 4184 / ISO 606",
+  "key_formula": "F_1 / F_2 = e^(μ_v · α) , μ_v = μ / sin(φ/2)",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

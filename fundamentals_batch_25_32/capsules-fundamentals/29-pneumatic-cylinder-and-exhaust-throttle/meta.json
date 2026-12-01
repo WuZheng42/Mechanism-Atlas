@@ -1,0 +1,24 @@
+{
+  "id": "29-pneumatic-cylinder-and-exhaust-throttle",
+  "slug": "pneumatic-cylinder-and-exhaust-throttle",
+  "title_zh": "双轴防转气缸与排气节流调速回路",
+  "title_en": "Twin-Rod Pneumatic Cylinder & Exhaust Throttle (Meter-Out)",
+  "category": "气动执行与控制基础",
+  "category_en": "Pneumatic Actuation & Control",
+  "tags": [
+    "SMC CXSM20",
+    "双轴防转气缸",
+    "排气节流",
+    "Meter-Out",
+    "爬行抖动对比"
+  ],
+  "summary": "半透明剖切双轴防转气缸与双排气节流调速阀，一键对比排气节流背压平稳与进气节流低速爬行抖动原理。",
+  "core_function": "双杆防转倍增推力直线执行与气动排气背压平稳调速",
+  "key_standard": "SMC CXSM20 / AS2201F Meter-Out",
+  "key_formula": "F_out = 2 · (π·D²/4) · P · η",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

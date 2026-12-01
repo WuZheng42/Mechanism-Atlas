@@ -1,0 +1,24 @@
+{
+  "id": "30-seals-oring-oil-seal-labyrinth",
+  "slug": "seals-oring-oil-seal-labyrinth",
+  "title_zh": "工业动静密封三剑客：O 型圈、骨架油封与迷宫密封",
+  "title_en": "Industrial Seals Trio: O-Ring, Radial Oil Seal & Labyrinth Seal",
+  "category": "密封、公差与工艺DFM",
+  "category_en": "Seals, Tolerances & DFM",
+  "tags": [
+    "ISO 3601 O型圈",
+    "DIN 3760 骨架油封",
+    "迷宫密封",
+    "自紧密封",
+    "沟槽填充率"
+  ],
+  "summary": "250° 扇形微距剖切并排解剖 O 型圈高压自紧压缩、TC 双唇骨架油封自紧拉簧与高速零摩擦迷宫密封三大机理。",
+  "core_function": "依据静态、中速旋转与超高速工况实现防漏油防尘可靠密封",
+  "key_standard": "ISO 3601 / DIN 3760 TC / Labyrinth",
+  "key_formula": "ε = (d_2 - h) / d_2 ∈ [15%, 25%]",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

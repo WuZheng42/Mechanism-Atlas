@@ -1,0 +1,25 @@
+{
+  "id": "06-shaft-and-linear-bushing",
+  "slug": "shaft-and-linear-bushing",
+  "title_zh": "精密光轴与法兰直线滚珠轴承模组",
+  "title_en": "Linear Shaft (Ø20 g6) & Flanged Linear Bushing (LMF20UU + SK20)",
+  "category": "机械基础篇 · 直线导向副",
+  "category_en": "Mechanical Fundamentals · Linear Guides",
+  "tags": [
+    "精密光轴",
+    "LMF20UU",
+    "SK20支座",
+    "直线轴承",
+    "挠度公式",
+    "ISO 4032"
+  ],
+  "summary": "完整建模 Ø20 g6 镀铬淬火光轴、带 90° 剖切的 LMF20UU 圆法兰直线轴承（5 列尼龙保持架 + 45 颗循环钢球 + 4 颗 M5 法兰螺钉）及一对 SK20 开口抱紧支座（含真实 M5 螺栓螺母）。",
+  "core_function": "以极低成本实现轻载紧凑直线导向，并对比其长跨度悬空抗挠度短板",
+  "key_standard": "LMF20UU / SK20 / Ø20 g6",
+  "key_formula": "δ_max = F·L^3 / (48·E·I) ; I = π·d^4 / 64",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

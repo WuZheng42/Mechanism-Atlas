@@ -1,0 +1,25 @@
+{
+  "id": "24-hydraulic-shock-absorber-and-rotary-damper",
+  "slug": "hydraulic-shock-absorber-and-rotary-damper",
+  "title_zh": "油压缓冲器与硅油旋转阻尼器耗能原理",
+  "title_en": "Linear Hydraulic Shock Absorber & Silicone-Oil Rotary Damper",
+  "category": "机械基础篇 · 联轴器、制动与储能",
+  "category_en": "Mechanical Fundamentals · Damping & Energy",
+  "tags": [
+    "油压缓冲器",
+    "渐缩节流孔",
+    "线性减速",
+    "硅油旋转阻尼器",
+    "黏性剪切",
+    "M20细牙"
+  ],
+  "summary": "90° 剖切展示工业线性油压缓冲器（细牙外螺纹缸体、六角锁紧螺母、5 级多孔渐缩节流内缸、活塞与螺旋复位簧）模拟滑块零反弹柔和刹停，并同步对比硅油旋转阻尼器的黏性剪切缓降。",
+  "core_function": "通过渐缩节流孔油液耗能实现高速冲击零反弹线性刹停，通过硅油黏性剪切实现静音缓降",
+  "key_standard": "ACE MC225 / M20×1.5 / Rotary Damper",
+  "key_formula": "E_total = 0.5·m·v^2 + F·s ; T_damp = c · ω",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

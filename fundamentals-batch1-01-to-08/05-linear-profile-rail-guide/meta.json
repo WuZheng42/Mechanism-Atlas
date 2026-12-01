@@ -1,0 +1,25 @@
+{
+  "id": "05-linear-profile-rail-guide",
+  "slug": "linear-profile-rail-guide",
+  "title_zh": "滚珠直线导轨与滑块四向等载荷循环",
+  "title_en": "Profile Linear Ball Guide (HIWIN HGH20CA / 45° 4-Row)",
+  "category": "机械基础篇 · 直线导向副",
+  "category_en": "Mechanical Fundamentals · Linear Guides",
+  "tags": [
+    "直线导轨",
+    "HGH20CA",
+    "四向等载荷",
+    "哥特式圆弧",
+    "循环钢珠",
+    "刮油密封"
+  ],
+  "summary": "以 HIWIN HGH20CA 为原型，精细建模 45° 四列哥特式滚道导轨（配真实 ISO 4762 M5 沉头螺钉与防尘孔塞）、透明可透视滑块、48 颗四回路循环钢珠、回流端盖、刮油片与黄铜注油嘴。",
+  "core_function": "通过四列 45° 循环滚珠实现高精度、低摩擦、四方向等载荷与高抗倾覆直线导向",
+  "key_standard": "HIWIN HGH20CA / ISO 4762 M5",
+  "key_formula": "L = (C / P)^3 × 50 km ; v_ball = 0.5 · v_carriage",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}

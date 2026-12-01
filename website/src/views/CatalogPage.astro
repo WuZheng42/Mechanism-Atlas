@@ -13,6 +13,7 @@ const groups = [
   { key: 'all', title: t.all, count: capsules.length },
   { key: 'general', title: t.filterGeneral, count: seriesCounts.general },
   { key: 'tracked', title: t.filterTracked, count: seriesCounts.tracked },
+  { key: 'fundamentals', title: t.filterFundamentals, count: seriesCounts.fundamentals },
 ];
 const categories = Array.from(new Set(capsules.map(item => item.filterCategory)))
   .sort((a, b) => categoryLabel(a, lang).localeCompare(categoryLabel(b, lang), lang === 'en' ? 'en' : 'zh-CN'));

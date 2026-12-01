@@ -1,0 +1,25 @@
+{
+  "id": "23-spring-family-and-belleville",
+  "slug": "spring-family-and-belleville",
+  "title_zh": "五大工业弹簧家族：压簧、拉簧、扭簧与叠层碟形弹簧",
+  "title_en": "Industrial Spring Family & Stacked Belleville Disc Springs (DIN 2093)",
+  "category": "机械基础篇 · 联轴器、制动与储能",
+  "category_en": "Mechanical Fundamentals · Springs & Energy",
+  "tags": [
+    "压缩弹簧",
+    "拉伸弹簧",
+    "扭转弹簧",
+    "碟形弹簧",
+    "DIN 2093",
+    "串并联刚度"
+  ],
+  "summary": "同屏动态展示 DIN 2095 压簧、DIN 2097 拉簧、DIN 2088 扭簧与 6 片剖切 DIN 2093 碟形弹簧组合，一键切换串联、并联与复合叠装并实时对比载荷-变形曲线。",
+  "core_function": "对比螺旋弹簧家族与高储能密度碟形弹簧的受力形态及串并联刚度调节规律",
+  "key_standard": "DIN 2095 / DIN 2097 / DIN 2093",
+  "key_formula": "k = G·d^4 / (8·D^3·n) ; k_stack = (n_par / m_ser) · k_1",
+  "files": {
+    "html": "index.html",
+    "glb": "model.glb",
+    "step": "model.step"
+  }
+}
